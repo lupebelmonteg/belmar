@@ -23,9 +23,12 @@ Calicata es una revista cultural que usa el vino como hilo conductor para hablar
    - Lenguaje simbólico con dirección de arte: objetos y materiales que representan cada idea (rama antigua = territorio; rocas = profundidad).
    - El vino solo aparece al final.
 4. **¿Qué fue lo difícil y cómo se resolvió?**
-   Lo difícil: explicar la idea sin enseñar el vino. Cómo se resolvió: _(pendiente)_
+   Lo difícil: explicar la idea sin enseñar el vino. Cómo se resolvió: poniendo el foco en lo que la revista cuenta de verdad (el territorio, la cultura, las historias de las personas que hay detrás, cómo ha cambiado el campo, cómo llega la innovación al sector). Calicata es en realidad una revista de humanidades: el vino es la excusa y el hilo conductor, no el tema.
 5. **¿Qué resultado tuvo o qué aprendimos?**
-   _(pendiente)_
+   - Se proyectó en la presentación de la revista, antes del aperitivo: dio al lanzamiento un tono mucho más épico y profundo que enseñar solo el objeto.
+   - Lo siguen usando mucho en redes y, sobre todo, en su web.
+   - Es su carta de presentación: cuando tienen que explicar a alguien qué es Calicata, le mandan el vídeo.
+   - Está ayudando a dar visibilidad a la revista ante autores que querían escribir sobre estos temas y no encontraban un medio adecuado.
 6. **¿Cuál es la mejor imagen del proyecto?**
    _(pendiente)_
 
