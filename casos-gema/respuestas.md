@@ -250,3 +250,41 @@ El equipo rodando en un concierto, con el estadio lleno detrás.
 - "Enseñar cómo trabajas también vende"
 - "Estadios llenos, viajes y fechas imposibles: así se hizo Descalzos"
 - "Un documental que cuenta un documental"
+
+---
+
+## 7. Anna Bonfill (2 exposiciones, incluye "Los secretos del corazón")
+
+- **Cliente:** Anna Bonfill, artista e ilustradora (y madre)
+- **Año:** 2024
+- **Qué es:** dos vídeos para presentar dos de sus exposiciones
+- **Equipo:** (pendiente)
+
+**Resumen para Gema**
+> Anna Bonfill es artista e ilustradora. Nos llamó para el vídeo de su primera exposición y le gustó tanto que repetimos con la segunda. Queríamos presentar su arte de forma breve y mostrar que se había expuesto y que había gustado. El reto: dar ritmo a un arte que pide contemplación y pausa, sin traicionar su identidad ni su espiritualidad, y a la vez llamar la atención en redes.
+
+**1. ¿Qué quería conseguir el cliente?**
+Presentar su arte de forma breve y mostrar sus exposiciones y la buena acogida del público.
+
+**2. ¿Cómo entendimos su historia?**
+- Su obra tiene una identidad y una espiritualidad muy propias: es un arte para mirar con calma.
+- Detrás está Anna: artista, ilustradora y madre.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+(pendiente)
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+- Lo difícil: dar ritmo a un arte pensado para contemplarse con pausa, sin traicionar su espiritualidad, y que a la vez funcionara en redes.
+- Cómo se resolvió: (pendiente)
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+- Le gustó tanto el primer vídeo que nos encargó el de su segunda exposición.
+- Trabajar con ella fue muy bonito: es muy agradecida con el trabajo.
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+La galería completa, con los cuadros expuestos.
+
+**Ideas de gancho para la portada**
+- "¿Cómo se le da ritmo a un arte que pide pausa?"
+- "Un vídeo de 1 minuto para una obra que se mira sin prisa"
+- "Primero una exposición. Luego, la segunda"
