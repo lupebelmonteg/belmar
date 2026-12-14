@@ -122,3 +122,41 @@ El plano del cocinero con el cuchillo "cortando el ojo", el homenaje a "Un perro
 - "Un vídeo de un restaurante con 2 estrellas Michelin… donde el restaurante no sale"
 - "Cortar para crear: un manifiesto para el chef más joven con 2 estrellas Michelin"
 - "Lo que Buñuel tiene que ver con la alta cocina"
+
+---
+
+## 4. A LA PAR
+
+- **Cliente:** Fundación A LA PAR (personas con discapacidad intelectual)
+- **Año:** 2025
+- **Equipo:** 20 personas (cámaras, editores, diseñadores gráficos, directora de arte, sonido…)
+- **Vídeo:** disco 2026 › CORPORATIVO › A LA PAR
+
+**Resumen para Gema**
+> A LA PAR estrenaba web y necesitaba todo su contenido audiovisual: más de 100 vídeos. Era una gran campaña y, para nosotros, un reto nuevo: crear el universo visual completo de una fundación muy grande. Con un equipo de 20 personas, organizamos los rodajes para mostrar todas sus actividades, siempre adaptándonos a las personas con discapacidad que participaban, para que el proceso fuera accesible, lo disfrutaran y se sintieran parte de lo que estábamos creando.
+
+**1. ¿Qué quería conseguir el cliente?**
+Llenar su web nueva de contenido: más de 100 vídeos que mostraran todo lo que hace la fundación.
+
+**2. ¿Cómo entendimos su historia?**
+- No era un vídeo, era crear un universo visual completo para una fundación muy grande.
+- Los protagonistas son las personas con discapacidad: tenían que disfrutar el proceso y sentirse parte de él.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+(pendiente: cómo planteasteis la campaña, el estilo visual…)
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+- Optimizar recursos y tiempo para poder mostrar todas las actividades de la fundación.
+- Que cada rodaje fuera lo más accesible posible para las personas con discapacidad, que lo disfrutaran y se sintieran parte.
+- Cómo se resolvió: con un equipo grande y organizado, de 20 personas. (Completar con Lupe.)
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+(pendiente)
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+(pendiente)
+
+**Ideas de gancho para la portada**
+- "Más de 100 vídeos para una sola web"
+- "Cómo se crea el universo visual de una fundación entera"
+- "Un rodaje en el que los protagonistas también disfrutan"
