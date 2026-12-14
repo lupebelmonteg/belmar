@@ -211,3 +211,31 @@ El cartel de Netflix en la pantalla del ordenador (durante el directo).
 - "Menos de una semana para emitir en directo desde Polonia para Netflix"
 - "Cuatro grandes directoras de fotografía, una cámara y un reloj en contra"
 - "Cuando Netflix llama con una semana de margen"
+
+---
+
+## 6. Vamos viendo
+
+- **Cliente:** Advenire Films
+- **Año:** 2024
+- **Qué es:** el making of de una película documental sobre un grupo de música
+- **Equipo:** (pendiente)
+
+**1. ¿Qué quería conseguir el cliente?**
+Un making of que contara cómo se hizo el documental y todos los retos que hubo por el camino.
+
+**2. ¿Cómo entendimos su historia?**
+- Hacer un documental sobre un grupo de música es una locura: fechas imposibles, grandes conciertos en estadios, muchos viajes.
+- La intención de Lupe: que al verlo, más gente tuviera ganas de hacer películas.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+(pendiente)
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+(pendiente)
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+(pendiente)
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+(pendiente)
