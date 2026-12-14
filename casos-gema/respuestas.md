@@ -290,3 +290,41 @@ La galería completa, con los cuadros expuestos.
 - "¿Cómo se le da ritmo a un arte que pide pausa?"
 - "Un vídeo de 1 minuto para una obra que se mira sin prisa"
 - "Primero una exposición. Luego, la segunda"
+
+---
+
+## 8. En mi piel (videoclip de Siéndole)
+
+- **Cliente:** Siéndole, cantante. Era su primer videoclip.
+- **Año:** 2024
+- **Equipo:** unas 5 personas (actriz, cámara, fotógrafo, editora e ilustradora)
+
+**Resumen para Gema**
+> Siéndole es cantante y "En mi piel" fue su primer videoclip. Quería algo distinto, simbólico y ligado a la letra de su canción. Unimos una grabación sencilla en estudio, en blanco y negro, con figuras que hacen acciones muy conceptuales, y animación fotograma a fotograma con ilustraciones por encima. Cada fotograma es distinto y es una pequeña obra: un trabajo enorme de la ilustradora que se ve en segundos.
+
+**1. ¿Qué quería conseguir el cliente?**
+Un primer videoclip distinto, que llamara la atención y estuviera ligado a lo simbólico y a la letra de la canción.
+
+**2. ¿Cómo entendimos su historia?**
+Era su carta de presentación como artista: tenía que reflejar el mundo simbólico de su canción.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+- Grabación sencilla en estudio, en blanco y negro, con figuras que hacen acciones muy conceptuales.
+- Encima, animación fotograma a fotograma con ilustraciones.
+- Una estética diferente que encaja con lo simbólico de la letra.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+- Lo difícil: la animación fotograma a fotograma fue un trabajo titánico. Cada frame es distinto y precioso, pero pasa rapidísimo.
+- Cómo se resolvió: con el enorme trabajo y el talento de la ilustradora, que dedicó muchísimo tiempo a cada fotograma. Para Lupe, el gran mérito del videoclip es suyo.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+- Su estética tan diferente le sirvió a la cantante para llamar la atención del público al que se dirigía.
+- Aprendimos que una buena colaboración con otra artista (la ilustradora) puede elevar todo el proyecto.
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+Dos manos a punto de juntarse, rodeadas de ilustraciones.
+
+**Ideas de gancho para la portada**
+- "Cada fotograma, dibujado a mano"
+- "Cómo se presenta una artista en su primer videoclip"
+- "Segundos en pantalla, semanas de trabajo"
