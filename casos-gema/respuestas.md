@@ -71,7 +71,7 @@ Mostrar todo lo que hay detrás del cuadro: la documentación, la investigación
 (pendiente)
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
-(pendiente)
+El pintor junto al cuadro terminado.
 
 **Ideas de gancho para la portada**
 - "Un cuadro que tardó meses en pintarse… y años de historia en documentarse"
