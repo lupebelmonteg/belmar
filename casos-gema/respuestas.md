@@ -171,3 +171,43 @@ Un momento del spot en el que una niña sonríe mirando a cámara. Hay varias bu
 - "Más de 100 vídeos para una sola web"
 - "Cómo se crea el universo visual de una fundación entera"
 - "Un rodaje en el que los protagonistas también disfrutan"
+
+---
+
+## 5. WWB – Camerimage (Netflix)
+
+- **Cliente:** Netflix y Women Without Borders Film Festival (WWB), organizadores del evento en el festival Camerimage (Polonia)
+- **Año:** 2026 (noviembre)
+- **Equipo:** 3 personas
+- **Dónde verlo:** Instagram de Women Without Borders Film Festival (publicaciones del evento) y canal de YouTube de Netflix (streaming)
+- **Ponentes del panel:** Gris Jordana (dir. de fotografía de "La bola negra"), Kate Reid ("Juego de tronos"), Ashley Barron y Eva Kraljević. *Gema: comprobar cómo se escriben los nombres en el Instagram de WWB antes de etiquetar.*
+
+**Resumen para Gema**
+> En el festival Camerimage, en Polonia, Netflix y Women Without Borders organizaron un panel con cuatro grandes directoras de fotografía. Para Netflix la formación es muy importante, y querían que el panel llegara a todo el mundo. Nos encargamos de producir el evento y emitirlo en directo desde Polonia en el canal de YouTube de Netflix. Además, lo grabamos, hicimos un reel resumen, fotografías y pequeñas entrevistas a las directoras. Todo con menos de una semana de antelación.
+
+**1. ¿Qué quería conseguir el cliente?**
+- Producir el evento y emitirlo en directo (streaming) desde Polonia en el canal de YouTube de Netflix.
+- Grabarlo, tener un reel resumen, fotografías y pequeñas entrevistas a las directoras.
+
+**2. ¿Cómo entendimos su historia?**
+- Para Netflix la formación es clave, y este panel reunía a cuatro referentes del cine.
+- Era una oportunidad de dar visibilidad a mujeres muy importantes de la dirección de fotografía.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+(pendiente)
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+- Lo difícil: nos contactaron con menos de una semana de antelación. Preparar todo el evento fue a contrarreloj.
+- Cómo se resolvió: (pendiente)
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+- Netflix y Women Without Borders quedaron muy satisfechos, y ya hemos hecho otros proyectos juntos.
+- Pudimos pasar mucho tiempo con las directoras del panel. Conocerlas de cerca, con lo que las admiramos, fue un regalo.
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+(pendiente)
+
+**Ideas de gancho para la portada**
+- "Menos de una semana para emitir en directo desde Polonia para Netflix"
+- "Cuatro grandes directoras de fotografía, una cámara y un reloj en contra"
+- "Cuando Netflix llama con una semana de margen"
