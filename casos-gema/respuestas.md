@@ -64,7 +64,8 @@ Mostrar todo lo que hay detrás del cuadro: la documentación, la investigación
 - Poner el foco en los detalles y en la investigación con historiadores: cada arma y cada animal tiene un porqué.
 
 **4. ¿Qué fue lo difícil y cómo se resolvió?**
-(pendiente)
+- Lo difícil: el óleo necesita su tiempo y a veces tardaba más en secar de lo previsto, así que el rodaje se alargó varias semanas.
+- Cómo se resolvió: en vez de verlo como un problema, lo convertimos en una ventaja. Hicimos más días de rodaje, pero más cortos, y eso nos dio muchas más conversaciones con el pintor y aprendimos mucho más. Al final, eso es justo lo que nos gusta de nuestro trabajo.
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
 (pendiente)
