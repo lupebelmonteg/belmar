@@ -388,7 +388,7 @@ Los fuegos artificiales con el reloj de la Puerta del Sol, lo más simbólico. (
 - **Cliente:** Construyendo Puentes (Cristina Ansorena). Más que una agencia de viajes: es una ONG que organiza viajes a Tierra Santa, protege y da voz a lo que ocurre allí.
 - **Año:** 2023
 - **Título:** "Es demasiado importante" es una frase del guion que escribió la propia clienta para hablar de su misión: llevar a gente a conocer esos lugares.
-- **Equipo:** (pendiente)
+- **Equipo:** 1 persona: Lupe sola, grabando todo el viaje
 
 **Resumen para Gema**
 > Construyendo Puentes nos pidió acompañarles en uno de sus viajes a Tierra Santa para mostrar cómo es viajar con ellos. Jerusalén, Belén y sus alrededores son zonas en conflicto, y había que enseñar cómo se visitan y cómo, al visitarlas, se ayuda a la gente local. Construyendo Puentes no es solo una agencia de viajes, sino una ONG: su viaje va mucho más allá del turismo. El reto era mostrar que un lugar con tanto sufrimiento también es un lugar bello.
