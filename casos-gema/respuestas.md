@@ -7,6 +7,7 @@ Borrador de trabajo. Cada caso: las 6 preguntas de la guía "Cómo preparar cada
 ## 1. Calicata
 
 - **Cliente:** Calicata (revista cultural con el vino como hilo conductor)
+- **Web:** https://www.calicatamagazine.com/
 - **Año:** 2025 (rodaje en abril)
 - **Vídeo:** disco 2025 B › CORPORATIVO › Calicata (hay versión larga, reels y "calicata pocket")
 
