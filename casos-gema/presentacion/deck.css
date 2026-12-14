@@ -1,0 +1,44 @@
+:root{--navy:#0F1822;--paper:#FCFCFA;--ink:#0F1822;--soft:#47505A;--yellow:#FFC629;--sky:#2ED9C3;--line:#DADDE0}
+section{padding:128px;font-family:'League Spartan',Arial,sans-serif;font-weight:300;letter-spacing:-0.02em;color:var(--ink);background:var(--paper)}
+.it{font-family:'Libertinus Sans',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
+/* portada */
+.cover{background:var(--navy);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between}
+.cover .eyebrow{font-family:'Libertinus Sans',Georgia,serif;font-style:italic;font-size:26px;letter-spacing:2px;text-transform:uppercase;color:var(--yellow);margin:0}
+.cover h1{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform:uppercase;font-size:128px;line-height:1.0;margin:0;color:var(--paper)}
+.cover .sub{font-size:34px;line-height:1.35;color:#C9CED4;margin:32px 0 0;width:1100px}
+.cover .logo{width:298px;height:122px;object-fit:contain}
+.cover .bottom{display:flex;justify-content:space-between;align-items:flex-end}
+.cover .note{font-size:26px;color:#A3ABB4;margin:0;width:700px;text-align:right}
+/* caso */
+.caso{padding:0;display:flex;background:var(--paper)}
+.caso .panel{width:720px;background:var(--navy);padding:96px 72px;display:flex;flex-direction:column;justify-content:space-between}
+.caso .num{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;font-size:144px;line-height:1;color:var(--yellow);margin:0}
+.caso .foto{border:2px dashed #4C5763;height:440px;display:flex;flex-direction:column;justify-content:center;padding:40px}
+.caso .foto .lbl{font-family:'Libertinus Sans',Georgia,serif;font-style:italic;font-size:26px;letter-spacing:2px;text-transform:uppercase;color:var(--sky);margin:0 0 16px}
+.caso .foto .desc{font-family:'Libertinus Sans',Georgia,serif;font-style:italic;font-size:40px;line-height:1.25;color:var(--paper);margin:0}
+.caso .marca{width:196px;height:80px;object-fit:contain;object-position:left}
+.caso .body{flex:1;padding:96px 112px 88px 96px;display:flex;flex-direction:column}
+.caso .meta{font-size:26px;letter-spacing:1px;text-transform:uppercase;color:var(--soft);margin:0}
+.caso .meta b{font-weight:600;color:var(--ink)}
+.caso h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform:uppercase;font-size:58px;line-height:1.08;margin:24px 0 0;color:var(--navy)}
+.caso h2 .it{font-weight:400;text-transform:none}
+.caso .grid{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;row-gap:32px;margin-top:44px}
+.caso .blk{border-top:2px solid var(--line);padding-top:20px}
+.caso .blk h3{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;font-size:24px;letter-spacing:1px;text-transform:uppercase;color:var(--navy);margin:0 0 10px}
+.caso .blk p{font-size:27px;line-height:1.35;color:var(--ink);margin:0}
+.caso .spacer{flex:1}
+.caso .cta{background:var(--navy);color:var(--paper);padding:28px 36px;display:flex;align-items:baseline;gap:24px}
+.caso .cta .q{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;font-size:24px;letter-spacing:1px;text-transform:uppercase;color:var(--yellow);margin:0;white-space:nowrap}
+.caso .cta .t{font-size:30px;line-height:1.25;margin:0;color:var(--paper)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.caso h2,.caso .grid,.caso .cta{animation:rise .6s ease-out both}
+.caso .grid{animation-delay:.15s}.caso .cta{animation-delay:.3s}
+.palabras{padding:0;display:flex;flex-direction:column;background:var(--paper)}
+.palabras .top{background:var(--navy);height:168px;padding:0 112px;display:flex;align-items:center;gap:40px}
+.palabras .top .n{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;font-size:96px;line-height:1;color:var(--yellow);margin:0}
+.palabras .top .k{font-family:'Libertinus Sans',Georgia,serif;font-style:italic;font-size:26px;letter-spacing:2px;text-transform:uppercase;color:var(--sky);margin:0 0 6px}
+.palabras .top .c{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;font-size:44px;text-transform:uppercase;color:var(--paper);margin:0}
+.palabras .top .p{margin-left:auto;font-size:26px;color:#A3ABB4;margin-top:0;margin-bottom:0}
+.palabras .txt{height:912px;box-sizing:border-box;overflow:hidden;padding:64px 112px 72px;column-count:3;column-gap:64px;column-fill:auto}
+.palabras .txt p{font-size:24px;line-height:1.42;margin:0 0 18px;color:var(--ink)}
+.palabras .txt p:first-child::before{content:"“";font-family:'Libertinus Sans',Georgia,serif;font-weight:700;font-size:72px;line-height:0;vertical-align:-24px;color:var(--navy);margin-right:6px}
