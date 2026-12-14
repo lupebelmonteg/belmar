@@ -66,9 +66,12 @@ Mostrar todo lo que hay detrás del cuadro: la documentación, la investigación
 **4. ¿Qué fue lo difícil y cómo se resolvió?**
 - Lo difícil: el óleo necesita su tiempo y a veces tardaba más en secar de lo previsto, así que el rodaje se alargó varias semanas.
 - Cómo se resolvió: en vez de verlo como un problema, lo convertimos en una ventaja. Hicimos más días de rodaje, pero más cortos, y eso nos dio muchas más conversaciones con el pintor y aprendimos mucho más. Al final, eso es justo lo que nos gusta de nuestro trabajo.
+- Otra parte dura: el cuadro ya está en el museo, pero el museo no abrirá hasta 2028. Es un trabajo que quizá no vea la luz del todo hasta entonces. (Contarlo en positivo: es una obra pensada para durar, que espera su momento.)
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
-(pendiente)
+- El documental se proyectó en la presentación del cuadro en sociedad.
+- Acompañará al cuadro en El Álamo cuando el museo abra, previsto para 2028.
+- Aprendimos que un buen proyecto a veces se mide en años: trabajamos para algo que se verá mucho después.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
 El pintor junto al cuadro terminado.
