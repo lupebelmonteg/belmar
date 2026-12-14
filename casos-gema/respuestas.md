@@ -271,11 +271,13 @@ Presentar su arte de forma breve y mostrar sus exposiciones y la buena acogida d
 - Detrás está Anna: artista, ilustradora y madre.
 
 **3. ¿Qué enfoque elegimos y por qué?**
-(pendiente)
+- Planos de detalle muy cerca de los cuadros, para que se aprecie la obra.
+- La voz de Anna guiando el vídeo: es ella quien cuenta su arte.
+- Planos de la gente mirando, para mostrar que la exposición gustó.
 
 **4. ¿Qué fue lo difícil y cómo se resolvió?**
 - Lo difícil: dar ritmo a un arte pensado para contemplarse con pausa, sin traicionar su espiritualidad, y que a la vez funcionara en redes.
-- Cómo se resolvió: (pendiente)
+- Cómo se resolvió: combinando detalles de los cuadros, la voz de Anna y la gente mirando. El ritmo lo da el montaje, pero la mirada sigue siendo pausada.
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
 - Le gustó tanto el primer vídeo que nos encargó el de su segunda exposición.
