@@ -333,12 +333,12 @@ Dos manos a punto de juntarse, rodeadas de ilustraciones.
 
 ## 9. Fin de Año en la Puerta del Sol
 
-- **Cliente:** la empresa que monta el escenario del Fin de Año en la Puerta del Sol (nombre por confirmar). BELMAR trabajó con Patricio SJ.
+- **Cliente:** Provocador, la empresa que monta el escenario del Fin de Año en la Puerta del Sol. BELMAR trabajó con Patricio SJ.
 - **Año:** 2025 (31 de diciembre)
 - **Equipo:** 3 personas (Patricio y Lupe en cámara y edición, Javi en diseño gráfico)
 
 **Resumen para Gema**
-> La empresa que monta el escenario de las campanadas y el concierto de Fin de Año en la Puerta del Sol quería mostrar la magnitud de su trabajo. No queríamos un resumen del evento, sino un vídeo que enseñara todo lo que hace falta para que esa noche ocurra. Grabamos horas de montaje en una plaza llena de gente y editamos muy rápido, con diseño gráfico para que el antes y el después se viera claro.
+> Provocador, la empresa que monta el escenario de las campanadas, y el concierto de Fin de Año en la Puerta del Sol quería mostrar la magnitud de su trabajo. No queríamos un resumen del evento, sino un vídeo que enseñara todo lo que hace falta para que esa noche ocurra. Grabamos horas de montaje en una plaza llena de gente y editamos muy rápido, con diseño gráfico para que el antes y el después se viera claro.
 
 **1. ¿Qué quería conseguir el cliente?**
 Dar visibilidad a su trabajo: mostrar la magnitud de montar un escenario así y que se viera que gracias a ellos el evento es posible.
@@ -359,10 +359,11 @@ El protagonista no era la fiesta, sino quienes la hacen posible: el increíble t
 - Cómo se resolvió: eligiendo bien qué grabar para que el montaje se entendiera de un vistazo (antes y después) y apoyándonos en el diseño gráfico.
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
-(pendiente)
+- A Provocador le sirve para enseñárselo a futuros clientes y demostrar que puede hacer eventos muy grandes.
+- Les gustó mucho y nos volvieron a contratar para otro evento.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
-(pendiente)
+Los fuegos artificiales con el reloj de la Puerta del Sol, lo más simbólico. (Gema puede elegir otra si encaja mejor con el texto.)
 
 **Ideas de gancho para la portada**
 - "Lo que no ves antes de las campanadas"
