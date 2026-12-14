@@ -229,13 +229,19 @@ Un making of que contara cómo se hizo el documental y todos los retos que hubo 
 - La intención de Lupe: que al verlo, más gente tuviera ganas de hacer películas.
 
 **3. ¿Qué enfoque elegimos y por qué?**
-(pendiente)
+- Seguir al equipo durante todo el rodaje: Lupe formaba parte del departamento de cámara y, además de la cámara principal, iba documentando lo que pasaba.
+- Entrevistas: algunas durante el rodaje y, al terminar la película, las del hilo conductor con el director, el guionista y el productor.
+- Antes de montar, escribimos un guion con un guionista, para contarlo como una historia.
 
 **4. ¿Qué fue lo difícil y cómo se resolvió?**
-(pendiente)
+- Elegir qué contar entre tantísimo material.
+- Que lo entendiera gente que no es del mundo del cine: quien es del oficio da muchas cosas por hechas.
+- Cómo se resolvió: con un guion previo al montaje, pensado para el público del grupo de música y no para cineastas. Un documental que cuenta el documental.
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
-(pendiente)
+- A la productora le encantó: en el making of se ve todo lo que se aprende y cómo evoluciona un proyecto de principio a fin.
+- Sirvió para promocionar la película en redes y lo vio mucha gente.
+- A quien no es del mundo del cine le pareció curiosísimo ver cómo se había hecho, y valoró el esfuerzo de todo el equipo.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
 (pendiente)
