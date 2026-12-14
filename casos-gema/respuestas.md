@@ -218,8 +218,8 @@ El cartel de Netflix en la pantalla del ordenador (durante el directo).
 
 - **Cliente:** Advenire Films
 - **Año:** 2024
-- **Qué es:** el making of de una película documental sobre un grupo de música
-- **Equipo:** (pendiente)
+- **Qué es:** el making of de "Descalzos", película documental sobre el grupo de música Hakuna
+- **Equipo:** 5 personas (guionista, cámara, cámara de entrevistas, editora y música)
 
 **1. ¿Qué quería conseguir el cliente?**
 Un making of que contara cómo se hizo el documental y todos los retos que hubo por el camino.
