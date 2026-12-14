@@ -205,7 +205,7 @@ Un momento del spot en el que una niña sonríe mirando a cámara. Hay varias bu
 - Pudimos pasar mucho tiempo con las directoras del panel. Conocerlas de cerca, con lo que las admiramos, fue un regalo.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
-(pendiente)
+El cartel de Netflix en la pantalla del ordenador (durante el directo).
 
 **Ideas de gancho para la portada**
 - "Menos de una semana para emitir en directo desde Polonia para Netflix"
