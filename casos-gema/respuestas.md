@@ -194,11 +194,11 @@ Un momento del spot en el que una niña sonríe mirando a cámara. Hay varias bu
 - Era una oportunidad de dar visibilidad a mujeres muy importantes de la dirección de fotografía.
 
 **3. ¿Qué enfoque elegimos y por qué?**
-(pendiente)
+Un equipo ligero de 3 personas: una en el directo, otra en cámara y otra en fotos y entrevistas. Así se cubría todo sin perder agilidad.
 
 **4. ¿Qué fue lo difícil y cómo se resolvió?**
 - Lo difícil: nos contactaron con menos de una semana de antelación. Preparar todo el evento fue a contrarreloj.
-- Cómo se resolvió: (pendiente)
+- Cómo se resolvió: con un equipo pequeño, con experiencia y muy coordinado, en el que cada persona sabía exactamente qué le tocaba.
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
 - Netflix y Women Without Borders quedaron muy satisfechos, y ya hemos hecho otros proyectos juntos.
