@@ -116,7 +116,7 @@ Dar a conocer el nombre y el talento de su cocinero, el más joven en tener 2 es
 - Que un cliente vuelva años después y nos dé libertad creativa es la mejor señal de confianza.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
-(pendiente)
+El plano del cocinero con el cuchillo "cortando el ojo", el homenaje a "Un perro andaluz". (Para redes, conviene que Gema elija un fotograma que se entienda como guiño artístico y no resulte desagradable al pasar rápido por el feed.)
 
 **Ideas de gancho para la portada**
 - "Un vídeo de un restaurante con 2 estrellas Michelin… donde el restaurante no sale"
