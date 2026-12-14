@@ -8,6 +8,7 @@ Borrador de trabajo. Cada caso: las 6 preguntas de la guía "Cómo preparar cada
 
 - **Cliente:** Calicata (revista cultural con el vino como hilo conductor)
 - **Web:** https://www.calicatamagazine.com/
+- **Equipo:** unas 10 personas (guionista, diseñadora gráfica, cámara, fotógrafo, directora de arte con 2 ayudantes y Lupe en la dirección)
 - **Año:** 2025 (rodaje en abril)
 - **Vídeo:** disco 2025 B › CORPORATIVO › Calicata (hay versión larga, reels y "calicata pocket")
 
@@ -47,6 +48,7 @@ Calicata es una revista cultural que usa el vino como hilo conductor para hablar
 
 - **Cliente:** El Álamo (museo en Texas, EE. UU.) y Fundación Iberdrola, que encargaron el cuadro y el documental. BELMAR trabajó con Patricio Sánchez-Jáuregui (director y guionista).
 - **Año:** 2026 (febrero)
+- **Equipo:** 5 personas (Patricio en la dirección, diseñador gráfico, director de fotografía y dos cámaras, entre ellos Lupe)
 - **Vídeo:** por confirmar (disco 2025 A › DOCUMENTAL › Dalmau - Iberdrola)
 
 **Resumen para Gema**
@@ -89,6 +91,7 @@ El pintor junto al cuadro terminado.
 
 - **Cliente:** Skina, restaurante de Marbella con 2 estrellas Michelin. Ya habíamos trabajado con ellos hace 4 años (vídeo para su web).
 - **Año:** 2025
+- **Equipo:** 5 personas (fotógrafo y director creativo, guionista, Lupe en cámara y edición)
 - **Vídeo:** BELMAR TOTAL VIDEOS › Skina 2025
 
 **Resumen para Gema**
@@ -143,18 +146,26 @@ Llenar su web nueva de contenido: más de 100 vídeos que mostraran todo lo que 
 - Los protagonistas son las personas con discapacidad: tenían que disfrutar el proceso y sentirse parte de él.
 
 **3. ¿Qué enfoque elegimos y por qué?**
-(pendiente: cómo planteasteis la campaña, el estilo visual…)
+- Mucha preproducción: guiones de cada vídeo para saber exactamente qué hacía falta en cada uno.
+- Un equipo especializado y dividido: planos generales, recursos, entrevistas, fotografía… Así se podía rodar todo y, a la vez, que todo siguiera la misma idea.
+- Un spot de lanzamiento para la web nueva y vídeos para cada sección y cada pequeña empresa de la fundación.
+- Versiones en horizontal y en vertical, para la web y para redes.
 
 **4. ¿Qué fue lo difícil y cómo se resolvió?**
 - Optimizar recursos y tiempo para poder mostrar todas las actividades de la fundación.
 - Que cada rodaje fuera lo más accesible posible para las personas con discapacidad, que lo disfrutaran y se sintieran parte.
-- Cómo se resolvió: con un equipo grande y organizado, de 20 personas. (Completar con Lupe.)
+- Cómo se resolvió: con una preproducción muy trabajada y la especialización del equipo de BELMAR (cada persona con su parte), todo coherente bajo una misma idea.
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
-(pendiente)
+- La web nueva se ve coherente de principio a fin, con su spot de lanzamiento.
+- Todas las secciones y pequeñas empresas de la fundación quedaron bien explicadas.
+- Las familias de las personas con discapacidad entienden por qué A LA PAR es la mejor opción para sus hijos.
+- Los resultados gustaron mucho: A LA PAR es hoy un cliente habitual de BELMAR.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
-(pendiente)
+Un momento del spot en el que una niña sonríe mirando a cámara. Hay varias buenas: Gema puede elegir la que mejor quede con el texto.
+
+**Nota para más adelante:** muchos vídeos hablan de educación y de artesanía, temas importantes para BELMAR. Se podrían hacer publicaciones aparte solo de artesanía y solo de educación.
 
 **Ideas de gancho para la portada**
 - "Más de 100 vídeos para una sola web"
