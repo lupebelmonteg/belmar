@@ -405,7 +405,7 @@ Acompañar al grupo durante todo el viaje y contarlo desde dentro. (Completar co
 
 **4. ¿Qué fue lo difícil y cómo se resolvió?**
 - Lo difícil: mostrar que un lugar donde hay tanto sufrimiento también puede ser un lugar bello.
-- Cómo se resolvió: (pendiente)
+- Cómo se resolvió: poniendo la mirada en la gente local (sus caras, su trabajo, su acogida) y en los lugares (la luz, los paisajes, los templos).
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
 (pendiente)
