@@ -244,4 +244,9 @@ Un making of que contara cómo se hizo el documental y todos los retos que hubo 
 - A quien no es del mundo del cine le pareció curiosísimo ver cómo se había hecho, y valoró el esfuerzo de todo el equipo.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
-(pendiente)
+El equipo rodando en un concierto, con el estadio lleno detrás.
+
+**Ideas de gancho para la portada**
+- "Enseñar cómo trabajas también vende"
+- "Estadios llenos, viajes y fechas imposibles: así se hizo Descalzos"
+- "Un documental que cuenta un documental"
