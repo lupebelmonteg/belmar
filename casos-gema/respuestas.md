@@ -387,6 +387,7 @@ Los fuegos artificiales con el reloj de la Puerta del Sol, lo más simbólico. (
 
 - **Cliente:** Construyendo Puentes (Cristina Ansorena). Más que una agencia de viajes: es una ONG que organiza viajes a Tierra Santa, protege y da voz a lo que ocurre allí.
 - **Año:** 2023
+- **Título:** "Es demasiado importante" es una frase del guion que escribió la propia clienta para hablar de su misión: llevar a gente a conocer esos lugares.
 - **Equipo:** (pendiente)
 
 **Resumen para Gema**
@@ -401,17 +402,21 @@ Mostrar cómo es un viaje con ellos a Tierra Santa, y que ese viaje va mucho má
 - No son solo una agencia de viajes, sino una ONG que protege y da voz a lo que ocurre allí.
 
 **3. ¿Qué enfoque elegimos y por qué?**
-Acompañar al grupo durante todo el viaje y contarlo desde dentro. (Completar con Lupe.)
+- Acompañar al grupo durante todo el viaje y contarlo desde dentro, con un guion escrito por la clienta sobre su misión.
+- Mostrar no solo los lugares turísticos, sino también los que te hacen entender lo duro que es vivir allí. Por ejemplo, la visita a una guardería que la ONG ayuda y que ese año había sufrido un ataque.
+- Además de la pieza principal, piezas cortas de cada día del viaje.
 
 **4. ¿Qué fue lo difícil y cómo se resolvió?**
 - Lo difícil: mostrar que un lugar donde hay tanto sufrimiento también puede ser un lugar bello.
 - Cómo se resolvió: poniendo la mirada en la gente local (sus caras, su trabajo, su acogida) y en los lugares (la luz, los paisajes, los templos).
 
 **5. ¿Qué resultado tuvo o qué aprendimos?**
-(pendiente)
+- Sirvió para dar a conocer la labor de la ONG.
+- A la clienta le gustó mucho.
+- Además de la pieza principal, tuvieron contenido corto de cada día del viaje.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
-(pendiente)
+Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la visita a la guardería. Gema puede proponer la que mejor funcione con el texto.
 
 **Ideas de gancho para la portada**
 - "Un viaje que no es turismo"
