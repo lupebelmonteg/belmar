@@ -30,7 +30,9 @@ Calicata es una revista cultural que usa el vino como hilo conductor para hablar
    - Es su carta de presentación: cuando tienen que explicar a alguien qué es Calicata, le mandan el vídeo.
    - Está ayudando a dar visibilidad a la revista ante autores que querían escribir sobre estos temas y no encontraban un medio adecuado.
 6. **¿Cuál es la mejor imagen del proyecto?**
-   _(pendiente)_
+   El final del vídeo: todo el equipo de Calicata posando y mirando a cámara.
+
+**Idea de cierre (imagen 6):** "¿Tu proyecto es más de lo que parece a primera vista? Hablemos."
 
 **Ideas de gancho para la portada (para Gema):**
 - "Una revista de vino donde el vino casi no aparece"
