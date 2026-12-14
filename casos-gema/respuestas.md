@@ -72,7 +72,7 @@ Mostrar todo lo que hay detrás del cuadro: la documentación, la investigación
 **5. ¿Qué resultado tuvo o qué aprendimos?**
 - El documental se proyectó en la presentación del cuadro en sociedad.
 - Acompañará al cuadro en El Álamo cuando el museo abra, previsto para 2028.
-- Aprendimos que un buen proyecto a veces se mide en años: trabajamos para algo que se verá mucho después.
+- Lo que aprendimos: estábamos contribuyendo a una pieza de arte histórica. Imagina tener hoy a Velázquez o a Goya explicando cómo pintaron sus cuadros: sería un regalo. Este documental es eso para el futuro. No envejece mientras el museo abre: es un documento tan valioso como el propio cuadro, porque cuenta cómo nació y queda unido a él para siempre.
 
 **6. ¿Cuál es la mejor imagen del proyecto?**
 El pintor junto al cuadro terminado.
@@ -81,3 +81,4 @@ El pintor junto al cuadro terminado.
 - "Un cuadro que tardó meses en pintarse… y años de historia en documentarse"
 - "Cada arma, cada animal: nada en este cuadro está por casualidad"
 - "La historia que casi nadie sabe: España ayudó a la independencia de EE. UU."
+- "¿Y si Velázquez nos hubiera contado cómo pintó Las Meninas?"
