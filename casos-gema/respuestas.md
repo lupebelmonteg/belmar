@@ -82,3 +82,43 @@ El pintor junto al cuadro terminado.
 - "Cada arma, cada animal: nada en este cuadro está por casualidad"
 - "La historia que casi nadie sabe: España ayudó a la independencia de EE. UU."
 - "¿Y si Velázquez nos hubiera contado cómo pintó Las Meninas?"
+
+---
+
+## 3. Skina
+
+- **Cliente:** Skina, restaurante de Marbella con 2 estrellas Michelin. Ya habíamos trabajado con ellos hace 4 años (vídeo para su web).
+- **Año:** 2025
+- **Vídeo:** BELMAR TOTAL VIDEOS › Skina 2025
+
+**Resumen para Gema**
+> Skina es un restaurante de Marbella con 2 estrellas Michelin, y su cocinero es el más joven de España en tenerlas. Esta vez no querían un vídeo del restaurante, sino uno que pusiera en valor el talento de su chef. Con libertad creativa, hicimos un manifiesto sobre el acto de cortar: cortar para crear algo nuevo, en la cocina y también en el montaje del propio vídeo. Nos alejamos de la estética de lujo habitual y buscamos algo icónico y ligado a la persona, con un guiño a Buñuel y a "Un perro andaluz" para presentar al cocinero como lo que es: un artista.
+
+**1. ¿Qué quería conseguir el cliente?**
+Dar a conocer el nombre y el talento de su cocinero, el más joven en tener 2 estrellas Michelin. Si crece el nombre del chef, crece también el restaurante.
+
+**2. ¿Cómo entendimos su historia?**
+- Ya conocíamos el restaurante (vídeo para su web 4 años antes). Esta vez el protagonista no era el local, sino la persona.
+- El cocinero es un artista, y había que contarlo como tal.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+- Un manifiesto sobre la importancia de cortar: al cortar se crea algo nuevo. Vale para la cocina y para el propio vídeo (el montaje también es cortar).
+- Un homenaje al arte español: estábamos en el sur y quisimos hacer algo icónico. Hicimos planos que recuerdan a "Un perro andaluz" de Buñuel (la escena de la navaja).
+- Nos encanta trabajar con moodboards y referentes. Lo que en su día fue vanguardia, hoy es tradición, y ese guiño eleva al cocinero al terreno del arte.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+- Lo difícil: desligarnos de la estética elegante y de lujo que se espera de un restaurante así.
+- Cómo se resolvió: poniendo a la persona en el centro y buscando una imagen más icónica y artística, apoyada en referentes del arte español.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+- El vídeo reforzó el nombre del cocinero y, con él, el del restaurante.
+- Este año Skina ha mantenido sus 2 estrellas Michelin y sigue siendo referencia de la alta gastronomía.
+- Que un cliente vuelva años después y nos dé libertad creativa es la mejor señal de confianza.
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+(pendiente)
+
+**Ideas de gancho para la portada**
+- "Un vídeo de un restaurante con 2 estrellas Michelin… donde el restaurante no sale"
+- "Cortar para crear: un manifiesto para el chef más joven con 2 estrellas Michelin"
+- "Lo que Buñuel tiene que ver con la alta cocina"
