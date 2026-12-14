@@ -39,3 +39,40 @@ Calicata es una revista cultural que usa el vino como hilo conductor para hablar
 - "Una revista de vino donde el vino casi no aparece"
 - "Cómo contar el territorio sin enseñar una sola botella"
 - "Un rodaje, una presentación y decenas de píldoras para redes"
+
+---
+
+## 2. The First Alamo
+
+- **Cliente:** El Álamo (museo en Texas, EE. UU.) y Fundación Iberdrola, que encargaron el cuadro y el documental. BELMAR trabajó con Patricio Sánchez-Jáuregui (director y guionista).
+- **Año:** 2026 (febrero)
+- **Vídeo:** por confirmar (disco 2025 A › DOCUMENTAL › Dalmau - Iberdrola)
+
+**Resumen para Gema**
+> El Álamo, un museo de Texas que se está construyendo ahora, encargó un cuadro al pintor Augusto Ferrer-Dalmau sobre la ayuda de España a la independencia de Estados Unidos. Junto a la Fundación Iberdrola, querían un pequeño documental que contara cómo se creaba ese cuadro. Acompañamos al pintor durante varios meses, en su día a día y en su investigación con historiadores. Descubrimos que cada detalle (cada arma, cada animal) tiene una historia detrás. El documental sirve para que quien vea el cuadro entienda todo el trabajo y la memoria que hay detrás.
+
+**1. ¿Qué quería conseguir el cliente?**
+Mostrar todo lo que hay detrás del cuadro: la documentación, la investigación y el proceso. Que el visitante del museo entienda que la obra es mucho más que lo que se ve.
+
+**2. ¿Cómo entendimos su historia?**
+- El cuadro cuenta un capítulo poco conocido: España ayudó a la independencia de Estados Unidos, entre otras cosas llevando comida a las tropas.
+- Recuperar esa memoria hoy es importante.
+- Que se vea que el arte lleva mucho trabajo de documentación detrás.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+- Acompañar al pintor varios meses, día a día, para ver cómo evolucionaba el cuadro.
+- Poner el foco en los detalles y en la investigación con historiadores: cada arma y cada animal tiene un porqué.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+(pendiente)
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+(pendiente)
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+(pendiente)
+
+**Ideas de gancho para la portada**
+- "Un cuadro que tardó meses en pintarse… y años de historia en documentarse"
+- "Cada arma, cada animal: nada en este cuadro está por casualidad"
+- "La historia que casi nadie sabe: España ayudó a la independencia de EE. UU."
