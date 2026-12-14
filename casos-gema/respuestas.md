@@ -258,7 +258,7 @@ El equipo rodando en un concierto, con el estadio lleno detrás.
 - **Cliente:** Anna Bonfill, artista e ilustradora (y madre)
 - **Año:** 2024
 - **Qué es:** dos vídeos para presentar dos de sus exposiciones
-- **Equipo:** (pendiente)
+- **Equipo:** 2 personas (Lupe y la editora)
 
 **Resumen para Gema**
 > Anna Bonfill es artista e ilustradora. Nos llamó para el vídeo de su primera exposición y le gustó tanto que repetimos con la segunda. Queríamos presentar su arte de forma breve y mostrar que se había expuesto y que había gustado. El reto: dar ritmo a un arte que pide contemplación y pausa, sin traicionar su identidad ni su espiritualidad, y a la vez llamar la atención en redes.
