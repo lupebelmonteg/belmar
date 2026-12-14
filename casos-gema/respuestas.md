@@ -328,3 +328,43 @@ Dos manos a punto de juntarse, rodeadas de ilustraciones.
 - "Cada fotograma, dibujado a mano"
 - "Cómo se presenta una artista en su primer videoclip"
 - "Segundos en pantalla, semanas de trabajo"
+
+---
+
+## 9. Fin de Año en la Puerta del Sol
+
+- **Cliente:** la empresa que monta el escenario del Fin de Año en la Puerta del Sol (nombre por confirmar). BELMAR trabajó con Patricio SJ.
+- **Año:** 2025 (31 de diciembre)
+- **Equipo:** 3 personas (Patricio y Lupe en cámara y edición, Javi en diseño gráfico)
+
+**Resumen para Gema**
+> La empresa que monta el escenario de las campanadas y el concierto de Fin de Año en la Puerta del Sol quería mostrar la magnitud de su trabajo. No queríamos un resumen del evento, sino un vídeo que enseñara todo lo que hace falta para que esa noche ocurra. Grabamos horas de montaje en una plaza llena de gente y editamos muy rápido, con diseño gráfico para que el antes y el después se viera claro.
+
+**1. ¿Qué quería conseguir el cliente?**
+Dar visibilidad a su trabajo: mostrar la magnitud de montar un escenario así y que se viera que gracias a ellos el evento es posible.
+
+**2. ¿Cómo entendimos su historia?**
+El protagonista no era la fiesta, sino quienes la hacen posible: el increíble trabajo de montaje que nadie ve.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+- No un vídeo resumen del evento, sino un vídeo del montaje.
+- Estar muy atentos a los momentos que mejor mostraban el avance del montaje.
+- Mostrar también el ambiente de la plaza.
+- Diseño gráfico para hacer el vídeo más interesante y explicar mejor el proceso.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+- Muchísimo material (el montaje dura muchas horas) y había que editarlo muy rápido.
+- Los cambios eran poco a poco y casi imperceptibles, aunque en un antes y después se notaban muchísimo.
+- La plaza estaba llena de gente y era muy difícil moverse.
+- Cómo se resolvió: eligiendo bien qué grabar para que el montaje se entendiera de un vistazo (antes y después) y apoyándonos en el diseño gráfico.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+(pendiente)
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+(pendiente)
+
+**Ideas de gancho para la portada**
+- "Lo que no ves antes de las campanadas"
+- "Millones miran el reloj. Nosotros miramos el escenario"
+- "Así se monta la noche más vista del año"
