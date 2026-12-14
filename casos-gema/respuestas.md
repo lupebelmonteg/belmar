@@ -422,3 +422,19 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 - "Un viaje que no es turismo"
 - "Belleza en un lugar herido"
 - "Viajar también puede ser ayudar"
+
+**Cómo contar este caso (tema delicado: zona en conflicto)**
+- El mensaje no es "ven de vacaciones", sino "ven a entender y a ayudar". El protagonista es el propósito.
+- Nombrar el conflicto con respeto, sin esconderlo y sin morbo. No tomar partido político.
+- La gente local aparece como anfitriona, con dignidad, nunca como víctima. Nada de imágenes de pena.
+- Equilibrar belleza (luz, paisajes, lugares sagrados) y realidad (la guardería). Ese contraste es lo que emociona.
+- No usar el conflicto como reclamo ("aventura", "zona prohibida").
+- Si salen niños de la guardería, comprobar que hay permiso o no mostrar caras.
+
+**Propuesta de carrusel**
+1. Portada: "¿Cómo se cuenta la belleza de un lugar herido?"
+2. Primero, escuchar: Construyendo Puentes es una ONG que lleva viajeros a Tierra Santa. Querían mostrar cómo es viajar con ellos.
+3. La decisión: acompañar el viaje desde dentro, con la mirada puesta en la gente local y en los lugares.
+4. Lo difícil: mostrar belleza donde hay sufrimiento. Visitamos también una guardería que la ONG apoya y que ese año había sufrido un ataque.
+5. El resultado: un vídeo que da a conocer su labor y piezas cortas de cada día del viaje. Una sola persona grabando todo.
+6. ¿Y tu empresa?: "¿Tu proyecto va más allá de lo que vendes? Hablemos."
