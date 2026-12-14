@@ -380,3 +380,40 @@ Los fuegos artificiales con el reloj de la Puerta del Sol, lo más simbólico. (
 - "Lo que no ves antes de las campanadas"
 - "Millones miran el reloj. Nosotros miramos el escenario"
 - "Así se monta la noche más vista del año"
+
+---
+
+## 10. Es demasiado importante (Construyendo Puentes)
+
+- **Cliente:** Construyendo Puentes (Cristina Ansorena). Más que una agencia de viajes: es una ONG que organiza viajes a Tierra Santa, protege y da voz a lo que ocurre allí.
+- **Año:** 2023
+- **Equipo:** (pendiente)
+
+**Resumen para Gema**
+> Construyendo Puentes nos pidió acompañarles en uno de sus viajes a Tierra Santa para mostrar cómo es viajar con ellos. Jerusalén, Belén y sus alrededores son zonas en conflicto, y había que enseñar cómo se visitan y cómo, al visitarlas, se ayuda a la gente local. Construyendo Puentes no es solo una agencia de viajes, sino una ONG: su viaje va mucho más allá del turismo. El reto era mostrar que un lugar con tanto sufrimiento también es un lugar bello.
+
+**1. ¿Qué quería conseguir el cliente?**
+Mostrar cómo es un viaje con ellos a Tierra Santa, y que ese viaje va mucho más allá del turismo.
+
+**2. ¿Cómo entendimos su historia?**
+- Son zonas en conflicto: había que contar cómo se visitan.
+- Viajar con ellos ayuda a la gente local.
+- No son solo una agencia de viajes, sino una ONG que protege y da voz a lo que ocurre allí.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+Acompañar al grupo durante todo el viaje y contarlo desde dentro. (Completar con Lupe.)
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+- Lo difícil: mostrar que un lugar donde hay tanto sufrimiento también puede ser un lugar bello.
+- Cómo se resolvió: (pendiente)
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+(pendiente)
+
+**6. ¿Cuál es la mejor imagen del proyecto?**
+(pendiente)
+
+**Ideas de gancho para la portada**
+- "Un viaje que no es turismo"
+- "Belleza en un lugar herido"
+- "Viajar también puede ser ayudar"
