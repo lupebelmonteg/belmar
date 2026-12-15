@@ -31,4 +31,3 @@ Preguntas para cada uno: qué quería conseguir el cliente, cómo entendimos su 
 | 28 | Observatorio de lo Invisible | Fundación Vía del Arte | 2023 | Arte |
 | 29 | Jubileo Roma | Arzobispado de Barcelona | 2024 | Viaje / documental |
 | 30 | B.E. Brand Embodiment | Nuria Urcelay | 2022 | Marca personal |
-| 31 | Vídeo farmacéuticos AEFC | AEFC | 2021 | Salud / asociación |
