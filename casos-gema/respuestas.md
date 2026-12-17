@@ -461,6 +461,8 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 - **1. ¿Qué quería conseguir?** Dar a conocer la travesía, mostrar su misión y tener contenido para redes. Querían contar cómo es la experiencia: no son una empresa que organiza viajes, sino una forma de profundizar en la historia, la literatura y la ciencia. Un viaje cultural, no turístico. Y también querían hablar de la importancia del grupo humano.
 - **2. Cómo entendimos su historia:** estaban preocupados porque nunca habían encontrado a nadie que entendiera a la vez su parte humanística y cultural y tuviera una buena mirada estética. Ese era justo el reto.
 - **3. Enfoque:** contar a las personas, con un tono reflexivo y profundo, y usar las conferencias de la travesía como hilo conductor.
-- **4. Lo difícil:** poco espacio y equipo ligero; muchos días, muchas vivencias distintas y muchísimo material.
+- **4. Lo difícil:** poco espacio y equipo ligero; muchos días, muchas vivencias distintas y muchísimo material. Lo resolvimos conviviendo con el grupo: siendo una más, la gente se abría y era más fácil saber qué contar.
 - **5. Resultado:** al cliente le gustó tanto la forma de trabajar que, en vez de una sola pieza resumen, ha pedido más contenido durante varios meses. Una parte ya está terminada y otra se seguirá haciendo a lo largo del año.
-- **Pendiente:** cómo se resolvió lo difícil, mejor imagen y equipo.
+- **6. Mejor imagen:** el barco en mitad del mar.
+- **Equipo:** Lupe sola.
+- **Ideas de portada:** “Un viaje que no se cuenta en kilómetros, sino en conversaciones” · “No buscaban un vídeo de viajes. Buscaban a alguien que entendiera por qué viajan”.
