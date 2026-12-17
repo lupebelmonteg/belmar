@@ -445,7 +445,10 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 
 - **Cliente:** Civitatis (directo). Vídeos de FITUR 2025, y en 2026 FITUR, Kick-off y Cividay.
 - **1. ¿Qué quería conseguir?** Lucirse en FITUR, motivar a su equipo en los eventos internos y transmitir que son una empresa muy grande e internacional.
+- **2. Cómo entendimos su historia:** lo que más nos ayudó fue su gente: un equipo joven y con mucha energía. Esa energía es lo que tenía que transmitir el vídeo.
 - **3. Enfoque:** ritmo y energía; una pieza propia para cada evento.
-- **4. Lo difícil:** mucha gente y poco tiempo.
+- **4. Lo difícil:** mucha gente y poco tiempo. Lo resolvimos con varias cámaras repartidas por el evento, un equipo con experiencia y montando durante el propio evento.
 - **5. Resultado:** repitieron, lo usaron en redes y ampliaron el encargo (de 1 evento en 2025 a 3 en 2026).
-- **Pendiente:** cómo entendimos su historia, cómo se resolvió lo difícil, mejor imagen y equipo.
+- **6. Mejor imagen:** alguna persona disfrazada en FITUR, que enseña la cultura de Civitatis.
+- **Equipo:** 3 personas.
+- **Ideas de portada:** “Cómo se graba la energía de 1.000 personas en un día” · “Una empresa grande, internacional… y con disfraces en FITUR”.
