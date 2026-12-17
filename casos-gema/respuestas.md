@@ -452,3 +452,15 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 - **6. Mejor imagen:** alguna persona disfrazada en FITUR, que enseña la cultura de Civitatis.
 - **Equipo:** 3 personas.
 - **Ideas de portada:** “Cómo se graba la energía de una empresa entera en un solo día” · “Una empresa grande, internacional… y con disfraces en FITUR”.
+
+---
+
+## 12. Oceanosofía – Travesía Ibiza-Formentera (2026)
+
+- **Cliente:** Oceanosofía (directo). Empresa con una misión cultural que organiza travesías para profundizar en la historia, la literatura y la ciencia.
+- **1. ¿Qué quería conseguir?** Dar a conocer la travesía, mostrar su misión y tener contenido para redes. Querían contar cómo es la experiencia: no son una empresa que organiza viajes, sino una forma de profundizar en la historia, la literatura y la ciencia. Un viaje cultural, no turístico. Y también querían hablar de la importancia del grupo humano.
+- **2. Cómo entendimos su historia:** estaban preocupados porque nunca habían encontrado a nadie que entendiera a la vez su parte humanística y cultural y tuviera una buena mirada estética. Ese era justo el reto.
+- **3. Enfoque:** contar a las personas, con un tono reflexivo y profundo, y usar las conferencias de la travesía como hilo conductor.
+- **4. Lo difícil:** poco espacio y equipo ligero; muchos días, muchas vivencias distintas y muchísimo material.
+- **5. Resultado:** al cliente le gustó tanto la forma de trabajar que, en vez de una sola pieza resumen, ha pedido más contenido durante varios meses. Una parte ya está terminada y otra se seguirá haciendo a lo largo del año.
+- **Pendiente:** cómo se resolvió lo difícil, mejor imagen y equipo.
