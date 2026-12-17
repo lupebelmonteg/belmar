@@ -438,3 +438,14 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 4. Lo difícil: mostrar belleza donde hay sufrimiento. Visitamos también una guardería que la ONG apoya y que ese año había sufrido un ataque.
 5. El resultado: un vídeo que da a conocer su labor y piezas cortas de cada día del viaje. Una sola persona grabando todo.
 6. ¿Y tu empresa?: "¿Tu proyecto va más allá de lo que vendes? Hablemos."
+
+---
+
+## 11. Civitatis (2025–2026)
+
+- **Cliente:** Civitatis (directo). Vídeos de FITUR 2025, y en 2026 FITUR, Kick-off y Cividay.
+- **1. ¿Qué quería conseguir?** Lucirse en FITUR, motivar a su equipo en los eventos internos y transmitir que son una empresa muy grande e internacional.
+- **3. Enfoque:** ritmo y energía; una pieza propia para cada evento.
+- **4. Lo difícil:** mucha gente y poco tiempo.
+- **5. Resultado:** repitieron, lo usaron en redes y ampliaron el encargo (de 1 evento en 2025 a 3 en 2026).
+- **Pendiente:** cómo entendimos su historia, cómo se resolvió lo difícil, mejor imagen y equipo.
