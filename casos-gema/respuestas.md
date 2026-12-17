@@ -477,4 +477,6 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 - **3. Enfoque:** un paralelismo entre la naturaleza y el interiorismo del restaurante: mezclamos imágenes del restaurante con imágenes de la naturaleza, y funcionó muy bien.
 - **4. Lo difícil:** contar la idea, y no solo enseñar un espacio.
 - **5. Resultado:** ganaron varios premios con esos diseños y obtuvieron insignias de sostenibilidad.
-- **Pendiente:** mejor imagen y equipo.
+- **6. Mejor imagen:** los peces en relieve formando un círculo.
+- **Equipo:** 2 personas.
+- **Ideas de portada:** “No querían un vídeo para redes. Querían convencer a un jurado europeo” · “Cuando un restaurante se diseña mirando a la naturaleza”.
