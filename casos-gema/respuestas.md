@@ -451,4 +451,4 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 - **5. Resultado:** repitieron, lo usaron en redes y ampliaron el encargo (de 1 evento en 2025 a 3 en 2026).
 - **6. Mejor imagen:** alguna persona disfrazada en FITUR, que enseña la cultura de Civitatis.
 - **Equipo:** 3 personas.
-- **Ideas de portada:** “Cómo se graba la energía de 1.000 personas en un día” · “Una empresa grande, internacional… y con disfraces en FITUR”.
+- **Ideas de portada:** “Cómo se graba la energía de una empresa entera en un solo día” · “Una empresa grande, internacional… y con disfraces en FITUR”.
