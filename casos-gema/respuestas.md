@@ -466,3 +466,15 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 - **6. Mejor imagen:** el barco en mitad del mar.
 - **Equipo:** Lupe sola.
 - **Ideas de portada:** “Un viaje que no se cuenta en kilómetros, sino en conversaciones” · “No buscaban un vídeo de viajes. Buscaban a alguien que entendiera por qué viajan”.
+
+---
+
+## 13. Ana Padilla – Aima Arquitectura (2023)
+
+- **Cliente:** Ana Padilla, de Aima Arquitectura (directo). Vídeos “Poseidón” y “La senda de Omaña”.
+- **1. ¿Qué quería conseguir?** Contar sus proyectos para presentarse a grandes concursos europeos. A diferencia de otros clientes, no necesitaban algo para redes, sino algo mucho más profundo. Por eso pudimos hacer vídeos más largos de lo habitual, de unos 5 minutos, para que el jurado viera que era un estudio con una filosofía importante detrás.
+- **2. Cómo entendimos su historia:** su diseño está muy inspirado en la naturaleza.
+- **3. Enfoque:** un paralelismo entre la naturaleza y el interiorismo del restaurante: mezclamos imágenes del restaurante con imágenes de la naturaleza, y funcionó muy bien.
+- **4. Lo difícil:** contar la idea, y no solo enseñar un espacio.
+- **5. Resultado:** ganaron varios premios con esos diseños y obtuvieron insignias de sostenibilidad.
+- **Pendiente:** mejor imagen y equipo.

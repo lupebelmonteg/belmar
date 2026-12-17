@@ -6,7 +6,7 @@ Criterio: proyectos que se parecen a lo que BELMAR quiere vender y se pueden rep
 |---|---|---|---|---|
 | 11 | Civitatis | Civitatis | 2025–2026 | Viajes / eventos |
 | 12 | Oceanosofía – Travesía Ibiza-Formentera | Oceanosofía | 2026 | Viajes / experiencias |
-| 13 | Aima Arquitectura | Aima Arquitectura | 2023 | Arquitectura e interiorismo |
+| 13 | Ana Padilla | Ana Padilla (Aima Arquitectura) | 2023 | Arquitectura e interiorismo |
 | 14 | MDB | Nuria Urcelay | 2024 | Documental de deporte |
 | 15 | La voz de la mujer en la tuna | Tunas de la Complutense | 2024 | Documental / música |
 | 16 | El Maestro | Universidad Francisco de Vitoria | 2025 | Documental largometraje |
