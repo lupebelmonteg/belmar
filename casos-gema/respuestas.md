@@ -480,3 +480,31 @@ Algo que se reconozca al momento como Tierra Santa: por ejemplo, el muro, o la v
 - **6. Mejor imagen:** los peces en relieve formando un círculo.
 - **Equipo:** 2 personas.
 - **Ideas de portada:** “No querían un vídeo para redes. Querían convencer a un jurado europeo” · “Cuando un restaurante se diseña mirando a la naturaleza”.
+
+---
+
+## 14. MDB – documental de deporte (Nuria Urcelay, 2024)
+
+- **Cliente:** Nuria Urcelay. Documental sobre un deportista con una historia de superación. Se rodó en parte en Canarias.
+- **Equipo:** 3 personas.
+- **Estado:** no se terminó. Lupe quiere contarlo como caso de **aprendizaje**.
+
+**1. ¿Qué quería conseguir el cliente?**
+Inspirar y motivar con la historia de superación de un deportista.
+
+**2. ¿Cómo entendimos su historia?**
+Poniendo a las personas en el centro: escuchar al deportista y a quienes le rodean.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+Contar a las personas, con estilo de documental de cine: calma, observación y profundidad, en lugar de un vídeo deportivo de ritmo rápido.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+El rodaje tuvo que hacer pausas para esperar más financiación. Lo aprendido: rodar por fases, de forma que cada fase tenga sentido por sí sola.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+El documental no se terminó, pero el proyecto le sirvió a Lupe para conocer a mucha gente. Y dejó una lección que hoy aplica: en proyectos largos, rodar por fases.
+
+**6. ¿Cuál es la mejor imagen?**
+Un plano de dron de Canarias (en el disco 2025 A › DOCUMENTAL/MDB Atencion/Canarias/Dron).
+
+**Nota para Gema:** es un caso distinto a los demás. No vende un resultado, sino una forma de trabajar. Para la portada: "No todos los proyectos llegan al final. Este nos enseñó a rodar por fases." No hace falta nombrar al deportista ni a la clienta si no lo confirma Lupe.
