@@ -508,3 +508,30 @@ El documental no se terminó, pero el proyecto le sirvió a Lupe para conocer a 
 Un plano de dron de Canarias (en el disco 2025 A › DOCUMENTAL/MDB Atencion/Canarias/Dron).
 
 **Nota para Gema:** es un caso distinto a los demás. No vende un resultado, sino una forma de trabajar. Para la portada: "No todos los proyectos llegan al final. Este nos enseñó a rodar por fases." No hace falta nombrar al deportista ni a la clienta si no lo confirma Lupe.
+
+---
+
+## 15. La voz de la mujer en la tuna (Tunas de la Complutense)
+
+- **Cliente:** Tunas de la Complutense.
+- **Equipo:** 4 o más personas.
+
+**1. ¿Qué quería conseguir el cliente?**
+Dar visibilidad a las mujeres tunas, romper el tópico de lo que la gente imagina cuando piensa en una tuna y celebrar su historia.
+
+**2. ¿Cómo entendimos su historia?**
+Viéndolas actuar: la tuna es tradición, pero también es un grupo de hoy, con su energía.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+Unir tradición y presente, con ritmo y energía: mostrar que una tradición antigua está muy viva y que las mujeres forman parte de ella.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+Era mucha gente. Se resolvió con varias cámaras y grabando durante sus actuaciones reales, aprovechando momentos que ya estaban ocurriendo en vez de prepararlos.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+Les encantó y lo compartieron. Además llamó la atención de gente de fuera del mundo de la tuna.
+
+**6. ¿Cuál es la mejor imagen?**
+Una tuna cantando con la capa, en primer plano.
+
+**Idea de portada para Gema:** "¿Qué imaginas cuando oyes la palabra tuna?"
