@@ -592,3 +592,30 @@ Se proyectó en un encuentro de la congregación y les ayudó a conocerse mejor 
 Un plano en Filipinas.
 
 **Idea de portada para Gema:** "Siete países, una misma misión."
+
+---
+
+## 18. Bel Espoir / Liberté (2025)
+
+- **Cliente:** la asociación de los barcos Bel Espoir y Liberté.
+- **Equipo:** Lupe sola.
+
+**1. ¿Qué quería conseguir el cliente?**
+Contar su proyecto, atraer a jóvenes y participantes para próximas travesías y conseguir apoyo y donaciones.
+
+**2. ¿Cómo entendimos su historia?**
+Navegando con ellos: viviendo la convivencia a bordo con gente de muchos países.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+Estilo documental, con cuatro ingredientes: las personas a bordo, la vida diaria en el barco, el mar y la aventura.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+Gente de muchos idiomas y nacionalidades, y mucho material de muchos días. Se resolvió contando con imágenes y poca palabra, para que cualquiera lo entienda, hable el idioma que hable.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+Les encantó y lo usan para dar a conocer el proyecto. Llegaron nuevos participantes y repitieron con BELMAR.
+
+**6. ¿Cuál es la mejor imagen?**
+El barco con las velas desplegadas.
+
+**Idea de portada para Gema:** "¿Cómo se cuenta una historia en la que cada uno habla un idioma?"
