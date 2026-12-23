@@ -564,3 +564,31 @@ La universidad quedó encantada, y la película sigue su recorrido.
 El cartel de la película (en el disco 2026 › DOCUMENTAL/UVF/El Maestro - Cartel).
 
 **Idea de portada para Gema:** "¿Cómo se hace actual a alguien que murió hace casi 500 años?"
+
+---
+
+## 17. The Heartbeat of Nazareth (Hermanas de la Sagrada Familia de Nazaret, para Diego Blanco)
+
+- **Cliente:** Diego Blanco, para las Hermanas de la Sagrada Familia de Nazaret.
+- **Países:** Bielorrusia, Polonia, Estados Unidos, Tierra Santa (Nazaret), Italia, España y Filipinas.
+- **Equipo:** 4 o más personas.
+
+**1. ¿Qué quería conseguir el cliente?**
+Contar la misión de las hermanas en el mundo.
+
+**2. ¿Cómo entendimos su historia?**
+Conviviendo con ellas en su día a día.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+Las hermanas en primera persona y su vida cotidiana: que fueran ellas quienes contaran su misión, sin discursos.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+Rodar en siete países y contar un tema íntimo y espiritual. Se resolvió con un equipo ligero y discreto, que no rompía su rutina, y conviviendo con ellas antes de grabar.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+Se proyectó en un encuentro de la congregación y les ayudó a conocerse mejor entre ellas, de un país a otro.
+
+**6. ¿Cuál es la mejor imagen?**
+Un plano en Filipinas.
+
+**Idea de portada para Gema:** "Siete países, una misma misión."
