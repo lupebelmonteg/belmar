@@ -535,3 +535,32 @@ Les encantó y lo compartieron. Además llamó la atención de gente de fuera de
 Una tuna cantando con la capa, en primer plano.
 
 **Idea de portada para Gema:** "¿Qué imaginas cuando oyes la palabra tuna?"
+
+---
+
+## 16. El Maestro – documental largometraje (UFV)
+
+- **Cliente:** Universidad Francisco de Vitoria (UFV).
+- **Protagonista:** Francisco de Vitoria, profesor en Salamanca, muerto en 1546.
+- **Equipo:** más de 10 personas.
+- **Estado:** terminado, todavía en recorrido.
+
+**1. ¿Qué quería conseguir el cliente?**
+Rendir homenaje a un profesor, Francisco de Vitoria, e inspirar a los alumnos de hoy.
+
+**2. ¿Cómo entendimos su historia?**
+A través de quienes hoy le conocen y le estudian: sus testimonios fueron el hilo.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+Tratarlo como una película de cine y no como un vídeo institucional, con los testimonios guiando la historia.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+Dos retos: pasar de hacer vídeos a hacer un largometraje, y hablar de alguien que murió en el siglo XVI. Se resolvió conectando sus ideas con problemas de hoy, para que el protagonista resultara actual y cercano.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+La universidad quedó encantada, y la película sigue su recorrido.
+
+**6. ¿Cuál es la mejor imagen?**
+El cartel de la película (en el disco 2026 › DOCUMENTAL/UVF/El Maestro - Cartel).
+
+**Idea de portada para Gema:** "¿Cómo se hace actual a alguien que murió hace casi 500 años?"
