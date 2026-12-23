@@ -619,3 +619,30 @@ Les encantó y lo usan para dar a conocer el proyecto. Llegaron nuevos participa
 El barco con las velas desplegadas.
 
 **Idea de portada para Gema:** "¿Cómo se cuenta una historia en la que cada uno habla un idioma?"
+
+---
+
+## 19. Nintai – "La perfecta paciencia" (Agencia Gastro)
+
+- **Cliente:** restaurante Nintai, a través de Agencia Gastro.
+- **Equipo:** 2 personas.
+
+**1. ¿Qué quería conseguir el cliente?**
+Transmitir la filosofía del restaurante, distinguirse de otros japoneses y tener contenido para su web y sus redes.
+
+**2. ¿Cómo entendimos su historia?**
+Su nombre lo dice: Nintai significa paciencia. Esa idea lo ordenaba todo.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+La paciencia como concepto: ritmo lento, las manos del cocinero en primer plano y una voz con un texto poético. El vídeo no enseña un menú: cuenta una forma de cocinar.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+Había poco tiempo de rodaje y había que contar una idea, no solo enseñar platos. Se resolvió con pocos platos muy cuidados y un equipo pequeño y ágil.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+Les encantó y lo usan en su web y sus redes.
+
+**6. ¿Cuál es la mejor imagen?**
+Las manos del cocinero preparando un plato.
+
+**Idea de portada para Gema:** "¿Se puede grabar la paciencia?"
