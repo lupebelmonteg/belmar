@@ -646,3 +646,30 @@ Les encantó y lo usan en su web y sus redes.
 Las manos del cocinero preparando un plato.
 
 **Idea de portada para Gema:** "¿Se puede grabar la paciencia?"
+
+---
+
+## 20. El Ganso (2024, con De Michele & Wieshamm)
+
+- **Cliente:** El Ganso, a través de la agencia De Michele & Wieshamm.
+- **Equipo:** 3 personas.
+
+**1. ¿Qué quería conseguir el cliente?**
+Presentar una colección.
+
+**2. ¿Cómo entendimos su historia?**
+Partiendo del briefing de la agencia y del universo visual de la marca: sus colores y su luz.
+
+**3. ¿Qué enfoque elegimos y por qué?**
+Ritmo, frescura y detalles de la ropa: que se notara la energía de la marca y la calidad de las prendas.
+
+**4. ¿Qué fue lo difícil y cómo se resolvió?**
+Mucha ropa en poco tiempo, y encajar con una marca de estilo muy definido. Se resolvió pensando antes el orden de los looks, trabajando muy coordinados con la agencia y respetando su paleta de colores y su luz.
+
+**5. ¿Qué resultado tuvo o qué aprendimos?**
+Les gustó mucho y lo usaron en su web y sus redes.
+
+**6. ¿Cuál es la mejor imagen?**
+Un detalle de la ropa: un tejido o una costura.
+
+**Idea de portada para Gema:** "Una colección entera, en muy poco tiempo."
