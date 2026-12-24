@@ -108,7 +108,7 @@ html{scroll-padding-top:72px}
 </header>
 
 <nav class="scroll" aria-label="Secciones">
-<a href="#competencia">Competencia</a><a href="#lujo">Verano de lujo</a><a href="#marca">Marca y tono</a><a href="#presupuesto">Presupuesto</a><a href="#esquema">Esquema</a><a href="#bitacora">Bitácora</a>
+<a href="#competencia">Competencia</a><a href="#lujo">Verano de lujo</a><a href="#campus">El campus</a><a href="#marca">Marca y tono</a><a href="#presupuesto">Presupuesto</a><a href="#esquema">Esquema</a><a href="#bitacora">Bitácora</a>
 </nav>
 
 <section class="band" id="competencia">
@@ -131,6 +131,22 @@ html{scroll-padding-top:72px}
 <p>Una familia con mucho dinero no elige solo entre campamentos de cine: elige entre un internado suizo, una travesía en velero, un campamento de idiomas en Marbella o el nuestro. Para compararlos todos, aquí va el precio por día. Lupe ha fijado 3.900 € por 10 días: 390 € al día, por encima de la goleta de Gimeloos en Ibiza (356 € al día), el campamento español para adolescentes más caro que hemos encontrado. Queda a la altura de los veleros del Caribe y por debajo de los internados suizos.</p>
 <div class="ladder2" id="ladder2"></div>
 <p class="note">Precio por día aproximado, en euros, convertido de francos suizos, dólares y libras. El campamento en barco que vio Lupe es Gimeloos (Valencia): 14–17 años, 8 días en la goleta Cervantes Saavedra, 2.850 € (3.200 € para no residentes), precio de la temporada pasada según SEK. Fuentes: <a href="https://cursosdeverano.sek.es/en/international-experiences/la-goleta/gimeloos/">Gimeloos en SEK</a>, <a href="https://www.swiss-camps.org/le-rosey-summer-camps-switzerland">Le Rosey</a> (cifras de terceros, sin tarifa oficial de 2026), <a href="https://www.actionquest.com/adventures/liberty-250/">ActionQuest</a>, <a href="https://summercamphub.com/sailing-summer-camps/">ActionQuest Nova</a>, <a href="https://www.gobroadreach.com/programs/middle-school-sailing-camp/">Broadreach</a>, <a href="https://www.leselfes.com/summer-camp/">Les Elfes</a>, <a href="https://www.oxford-royale.com/oxford-summer-school/film-academy-16-18">Oxford Royale</a>, <a href="https://trekking.gr/en/camps/teen-sailing-camp-sporades">velero en Grecia</a>, <a href="https://www.tuttinbarca.ch/en/camps">Tuttinbarca</a>, <a href="https://www.donquijote.org/summer-camps/marbella-centro/">Don Quijote Marbella</a>, <a href="https://smapse.com/catalog/marbella/holidays-camps-for-children/summer/">Sotogrande</a>, <a href="https://xpert-camps.com/campamento-nautico/">náutico en el Mar Menor</a>.</p>
+</div>
+</section>
+
+<section class="band" id="campus">
+<div class="in">
+<h2>El campus ya trae los extras de un campamento de lujo</h2>
+<p>Lo que en otros campamentos se paga aparte, en Puente Nuevo ya está: es lo que justifica, junto al cine, los 3.900 €. Hay que confirmar con Provocador qué servicios entran en el precio por persona y cuáles se pagan aparte, y el horario reservado para el grupo.</p>
+<div class="cols">
+<div><h3>Piscina</h3><p>La web oficial habla de una piscina exterior de temporada (de 13:00 a 21:00); otras fuentes mencionan una cubierta. Hay que confirmarlo.</p></div>
+<div><h3>Pistas deportivas</h3><p>Cuatro pistas de pádel y una pista multiusos de tenis, baloncesto, fútbol y voleibol, de 8:00 a 22:00.</p></div>
+<div><h3>Gimnasio</h3><p>Cardio y fuerza, con sauna y entrenador personal bajo petición. Habrá que ver si se permite su uso a menores.</p></div>
+<div><h3>Ocio al aire libre</h3><p>Minigolf, petanca, juego de la rana, circuito de calistenia y una senda botánica por el bosque.</p></div>
+<div><h3>Club social</h3><p>Sala de juegos con billar, futbolín y dardos, biblioteca, ludoteca y jardines: perfectos para las tardes y para rodar.</p></div>
+<div><h3>Naturaleza</h3><p>148 habitaciones en 27 casas, junto al río Alberche y el embalse. Cada rincón del campus es una localización.</p></div>
+</div>
+<p class="note" style="margin-top:16px">Fuentes: <a href="https://campuspuentenuevo.naturgy.com/servicios/instalaciones-deportivas">instalaciones deportivas</a> e <a href="https://campuspuentenuevo.naturgy.com/instalaciones">instalaciones</a> del Campus Puente Nuevo, y <a href="https://eventoplus.com/en/?p=216759">eventoplus</a>.</p>
 </div>
 </section>
 
@@ -168,8 +184,7 @@ html{scroll-padding-top:72px}
 <p>El alojamiento es el gasto más grande: unos 24.000 € si Naturgy cobra 70 € por persona y noche. El campus no publica tarifas, así que el precio sale de la negociación con Edu. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
 <div class="calc">
 <div>
-<label for="du">Duración <output id="duO"></output></label>
-<input type="range" id="du" min="7" max="14" step="1" value="10">
+<input type="hidden" id="du" value="10"><output id="duO" hidden></output>
 <label for="al">Alumnos <output id="alO"></output></label>
 <input type="range" id="al" min="16" max="40" step="1" value="30">
 <label for="pr">Precio por alumno <output id="prO"></output></label>
@@ -182,12 +197,11 @@ html{scroll-padding-top:72px}
 <input type="range" id="pv" min="0" max="30" step="1" value="15">
 <div class="presets">
 <button type="button" data-p="30,3900,70,0,15,10">10 días a 3.900 €</button>
-<button type="button" data-p="30,5400,70,0,15,14">2 semanas a 5.400 €</button>
 <button type="button" data-p="24,3900,70,0,15,10">10 días, solo 24 plazas</button>
 <button type="button" data-p="30,3900,70,50,15,10">10 días y Naturgy al 50 %</button>
 <button type="button" data-p="20,3900,70,0,15,10">Peor caso: 20 plazas</button>
 </div>
-<p class="note" style="margin-top:16px">Se calcula con una noche menos que días, 8 personas de equipo alojadas, equipo y sueldos proporcionales a los días, la cámara analógica de regalo (unos 70 € por alumno) y un 10 % de imprevistos. Hay que confirmar con una gestoría si se cobra IVA, porque no está claro que el campamento esté exento.</p>
+<p class="note" style="margin-top:16px">Se calcula con una noche menos que días, 8 personas de equipo alojadas, equipo y sueldos proporcionales a los días, la cámara desechable de regalo (unos 35 € por alumno) y un 10 % de imprevistos. Hay que confirmar con una gestoría si se cobra IVA, porque no está claro que el campamento esté exento.</p>
 </div>
 <div class="res">
 <p class="mut" style="margin:0">Bote para BELMAR</p>
@@ -207,7 +221,7 @@ html{scroll-padding-top:72px}
 <div><h3>Cortos</h3><p>10 equipos de 3. Cada alumno dirige un corto, hace la fotografía de otro y escribe el guion de un tercero, y todos pueden actuar en los de los demás. Cada corto dura de 1 a 15 minutos, tiene 1 o 2 personajes y se rueda en un solo día.</p></div>
 <div><h3>Diez días</h3><p>Días 1 a 3: recorrer el campus, idea y guion. Día 4: llega el equipo técnico y se hace un rodaje de prueba. Días 5 a 8: rodajes. Días 9 y 10: montaje y proyección final para las familias. Hay 4 masterclasses repartidas por el camino.</p></div>
 </div>
-<div style="margin-top:28px"><h3>El regalo: una cámara analógica con un solo carrete</h3><p>Cada alumno recibe al llegar una cámara de 35 mm con un carrete de 36 fotos para todo el campamento. Al tener solo 36 disparos, cada foto se piensa: es un ejercicio para construir su ojo crítico. El último día se revelan y se exponen junto a la proyección de los cortos. Coste estimado: unos 70 € por alumno (cámara sencilla de paso universal unos 40 €, carrete unos 10–12 € y revelado con escaneo unos 15 €). Ojo: hay cámaras de medio formato, como la Kodak Ektar H35, que sacan 72 fotos de un carrete de 36; para mantener el límite de 36 conviene una de formato completo.</p></div>
+<div style="margin-top:28px"><h3>El regalo: una cámara desechable para entrenar la mirada</h3><p>Cada alumno recibe al llegar una cámara analógica desechable con un solo carrete para todo el campamento. Con tan pocos disparos, cada foto se piensa: es un ejercicio para construir su ojo crítico. El último día se revelan y se exponen junto a la proyección de los cortos. Coste estimado: unos 35 € por alumno (cámara desechable de 27 o 39 fotos, de 20 a 27 €, y revelado con escaneo, unos 10–15 €; comprando 30 a la vez debería salir más barato).</p></div>
 <p class="note">El programa detallado, el presupuesto partida a partida y las tareas están en el proyecto de Notion «Campamento: BELMAR escuela de verano (Puente Nuevo)».</p>
 </div>
 </section>
@@ -237,6 +251,8 @@ const C=[
 {n:'NYFA, 1 semana',w:'Florencia y París',e:'14–17',d:'1 semana',p:1550,t:'1.725 $, alojamiento aparte',x:'Formato corto en ciudades europeas.',u:'https://www.nyfa.edu/youth-program/1-week-summer-film-camp-for-teens/'},
 {n:'Ohio University, cine',w:'Ohio, EE. UU.',e:'14–18',d:'por confirmar',p:1500,t:'1.670 $ con alojamiento',x:'Universitario, con becas.',u:'https://collegegazette.com/best-film-summer-programs-for-high-school-students/'},
 {n:'SCAC, campamento de cine',w:'Cataluña',e:'adolescentes',d:'por confirmar',p:1500,t:'unos 1.500 €',x:'Precio que recuerda Lupe; está por confirmar.',u:'',es:1},
+{n:'Hogar de la Madre, curso de medios',w:'Santa Cruz de Iguña, Cantabria',e:'16–30',d:'10 días',p:300,t:'unos 300 € sin transporte',x:'Asociación católica; el curso lo dan con HM Televisión. Del mismo grupo salen la serie Catholic Stuff y cortos de SHM Films. Cursos separados de chicos y chicas, unas 25 plazas; ruedan un corto sobre la vida de un santo. Precio y fechas de 2026 por confirmar.',u:'https://www.hogardelamadre.org/es/actividades/1211-campamentos-de-verano',es:1},
+{n:'Jovenmanía, campamento de cine',w:'Solórzano, Cantabria',e:'13–17',d:'10 días',p:200,t:'200 €, público',x:'Del Gobierno de Cantabria, en un albergue juvenil.',u:'https://www.campamentos.info/Noticias/campamentos-verano-jovenmania-del-gobierno-de-cantabria',es:1},
 {n:'Cinema Camp',w:'Castilla y León',e:'12–17',d:'7 días',p:420,t:'322–420 € con alojamiento',x:'Muy básico, con rodaje de corto.',u:'https://cinemacamp.es/',es:1},
 {n:'Cine y aventura',w:'El Escorial, Madrid',e:'13–18',d:'11 días',p:150,t:'150 €, público',x:'Lo organiza la Comunidad de Madrid, subvencionado.',u:'https://www.comunidad.madrid/actividades/2026/cine-aventura-ii-2026',es:1}
 ];
@@ -266,7 +282,7 @@ const L=[
 {f:'24 dic 2026',t:'Estudio de precios en España, primer presupuesto y esquema de plazas y cortos (en Notion). 10 tareas del proyecto apuntadas.'},
 {f:'24 dic 2026',t:'Competencia internacional, propuesta de marca «BELMAR Academy» y tono de voz, y calculadora con el descuento de Naturgy: este cuaderno.'},
 {f:'24 dic 2026',t:'Nombre elegido: BELMAR Academy. Comisión de Provocador añadida a la calculadora. Primera versión de la web para familias.'},
-{f:'24 dic 2026',t:'Comparativa con el verano de lujo (internados suizos, veleros, idiomas en Marbella) por precio al día. Lupe plantea subir a 3.500 €. Encontrado Gimeloos: 2.850 € por 8 días en goleta. Lupe fija el precio en 3.900 €, por encima de Gimeloos. Nueva idea: cámara analógica de regalo con un carrete de 36 fotos; la calculadora ya compara 10 días y 2 semanas.'},
+{f:'24 dic 2026',t:'Comparativa con el verano de lujo (internados suizos, veleros, idiomas en Marbella) por precio al día. Lupe plantea subir a 3.500 €. Encontrado Gimeloos: 2.850 € por 8 días en goleta. Añadidos el curso de medios del Hogar de la Madre (Cantabria, unos 300 €) y el campamento de cine de Jovenmanía (200 €). Lupe fija el precio en 3.900 €, por encima de Gimeloos. Nueva idea: cámara desechable de regalo para cada alumno. Formato fijado: 10 días (2 semanas sería demasiado caro). Los servicios del campus se venden como extras de lujo.'},
 {f:'Siguiente',t:'Dossier de patrocinio conjunto para Provocador y Naturgy. Después: borrador del correo a Falco y programa detallado.'},
 {f:'Más adelante',t:'Programa detallado con horarios, borrador de las bases y del contrato de cesión de derechos (a partir de los de Playlab), y dossier para las familias.'}
 ];
@@ -278,7 +294,7 @@ function calc(){
  const t=+$('du').value,a=+$('al').value,p=+$('pr').value,n=+$('no').value,d=+$('de').value,c=+$('pv').value;
  $('duO').textContent=t+' días';$('alO').textContent=a;$('prO').textContent=eu(p);$('noO').textContent=eu(n);$('deO').textContent=d+' %';$('pvO').textContent=c+' %';
  const aloj=Math.round((a+8)*(t-1)*n*(1-d/100));
- const items=[[`Alojamiento y comida (${t-1} noches)`,aloj],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Regalo: cámara analógica, carrete de 36 y revelado',a*70]];
+ const items=[[`Alojamiento y comida (${t-1} noches)`,aloj],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Regalo: cámara desechable y revelado',a*35]];
  const ing=a*p,com=Math.round(ing*c/100),sub=items.reduce((s,i)=>s+i[1],0),imp=Math.round(sub*.1),tot=sub+imp+com,b=ing-tot;
  $('bote').textContent=(b<0?'−':'')+eu(Math.abs(b));$('bote').classList.toggle('neg',b<0);
  $('eq').textContent=`Ingresos: ${eu(ing)} · Gastos: ${eu(tot)} · Precio por día: ${eu(Math.round(p/t))} · Precio mínimo para no perder: ${eu(Math.ceil((sub+imp)/(1-c/100)/a/10)*10)} por alumno`;
