@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BELMAR Academy</title>
+<meta name="claude:search" content="Propuesta de web para un campamento de verano de cine para adolescentes: portada ilustrada con un bosque al atardecer y una cámara, cómo son los diez días, qué se lleva cada alumno, el lugar, preguntas frecuentes y formulario de preinscripción. Landing page de campamento, escuela de cine de verano.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1117);--ink:light-dark(#101820,#eef1f4);--mut:light-dark(#55606b,#9aa6b2);--line:light-dark(#dfe3e7,#243040);--navy:#101820;--acc:light-dark(#e2492d,#ff6a4d);--soft:light-dark(#f2f4f6,#131c26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(36px,5.4vw,60px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,42px);font-weight:800}
+h3{font-size:20px;line-height:1.25}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.draft{background:var(--acc);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+header.nav{background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);flex-wrap:wrap}
+header.nav .brand{display:flex;align-items:center;gap:10px;font:800 19px Archivo,sans-serif;text-decoration:none}
+header.nav img{width:34px;height:34px}
+header.nav nav{display:flex;gap:6px;flex-wrap:wrap}
+header.nav nav a{text-decoration:none;font-size:15px;padding:10px 12px;color:#d5dde5}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:Inter,sans-serif}
+.cta.ghost{background:transparent;border:1px solid #ffffff66}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+.hero p{color:#c4cdd6;font-size:18px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:20px 32px;margin:24px 0 28px}
+.hero .facts div{display:flex;flex-direction:column}
+.hero .facts strong{font:800 30px/1 Archivo,sans-serif}
+.hero .facts small{color:#9fb0c0;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+svg.scene{width:100%;height:auto;display:block;border-radius:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(20px,3vw,40px)}
+.alt{background:var(--soft)}
+.days{display:grid;gap:0;margin-top:24px}
+.day{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.day b{font-family:Archivo,sans-serif;font-size:18px}
+.day .pill{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--acc);color:#fff;margin-left:6px;vertical-align:2px}
+@media(max-width:560px){.day{grid-template-columns:minmax(0,1fr);gap:4px}}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:640px){.roles{grid-template-columns:minmax(0,1fr)}}
+.roles div{background:var(--navy);color:#fff;padding:20px;border-radius:6px}
+.roles strong{font:800 40px/1 Archivo,sans-serif;color:#ff7a5c;display:block}
+.place{background:#1d3a2c;color:#fff}
+.place p{color:#cfe0d5}
+.place .cols strong{font:800 34px/1 Archivo,sans-serif;display:block}
+.place .cols small{color:#a9c4b2}
+details{border-top:1px solid var(--line);padding:16px 0}
+details summary{font-weight:600;cursor:pointer;font-size:17px;min-height:28px}
+details p{margin:10px 0 0}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin-top:20px;max-width:760px}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
+form .full{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+input,select,textarea{width:100%;font:16px Inter,sans-serif;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:48px}
+input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#ok{display:none;background:var(--navy);color:#fff;padding:20px;border-radius:6px;margin-top:16px;max-width:760px}
+.note{font-size:14px;color:var(--mut)}
+footer{background:var(--navy);color:#9fb0c0;font-size:14px}
+footer b{color:#fff;font-family:Archivo,sans-serif}
+html{scroll-padding-top:20px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div class="draft">Borrador de BELMAR Academy: fechas, precio y profesores están por confirmar. Esta web todavía no está publicada.</div>
+
+<header class="nav">
+<a class="brand" href="#inicio"><img src="data:image/png;base64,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" alt="">BELMAR Academy</a>
+<nav aria-label="Secciones"><a href="#como">Cómo funciona</a><a href="#lugar">El lugar</a><a href="#dudas">Dudas</a><a class="cta" href="#plaza" style="min-height:44px;padding:0 18px">Reservar plaza</a></nav>
+</header>
+
+<section class="band hero" id="inicio">
+<div class="in grid">
+<div>
+<h1>Tu primera película, en diez días</h1>
+<p>Un campamento de cine para adolescentes en plena naturaleza. Escriben, ruedan y montan su propio cortometraje con profesionales del cine en activo, y lo estrenan ante sus familias el último día.</p>
+<div class="facts">
+<div><strong>10 días</strong><small>con alojamiento y comidas</small></div>
+<div><strong>30 plazas</strong><small>grupos pequeños</small></div>
+<div><strong>10 cortos</strong><small>terminados y proyectados</small></div>
+</div>
+<div class="btns"><a class="cta" href="#plaza">Reservar plaza</a><a class="cta ghost" href="#como">Ver cómo son los 10 días</a></div>
+</div>
+<svg class="scene" viewBox="0 0 640 460" role="img" aria-label="Ilustración: una cámara de cine en un trípode frente a un bosque y un embalse al atardecer">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2a3a"/><stop offset="1" stop-color="#e8775a"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9775e"/><stop offset="1" stop-color="#22344a"/></linearGradient>
+</defs>
+<rect width="640" height="460" fill="url(#sky)"/>
+<circle cx="440" cy="250" r="46" fill="#ffc9a1"/>
+<path d="M0 250 Q120 190 230 230 T470 215 T640 235 V300 H0Z" fill="#5a4a63"/>
+<path d="M0 275 Q150 235 300 262 T640 258 V310 H0Z" fill="#3f3d52"/>
+<rect y="290" width="640" height="170" fill="url(#wat)"/>
+<rect x="380" y="300" width="120" height="4" fill="#ffd7b8" opacity=".6"/>
+<rect x="400" y="314" width="80" height="3" fill="#ffd7b8" opacity=".45"/>
+<g fill="#16241e">
+<path d="M0 300 L28 200 L56 300Z"/><path d="M36 300 L70 170 L104 300Z"/><path d="M90 300 L118 215 L146 300Z"/>
+<path d="M560 300 L590 190 L620 300Z"/><path d="M600 300 L628 220 L656 300Z"/>
+</g>
+<rect x="0" y="380" width="640" height="80" fill="#101820"/>
+<g transform="translate(250 205)">
+<path d="M40 110 L0 250 M70 110 L70 250 M100 110 L140 250" stroke="#0b0c0c" stroke-width="8" stroke-linecap="round"/>
+<rect x="10" y="40" width="130" height="72" rx="8" fill="#1f2b38"/>
+<rect x="10" y="40" width="130" height="14" rx="6" fill="#2c3b4c"/>
+<rect x="140" y="56" width="44" height="40" rx="4" fill="#26333f"/>
+<rect x="184" y="50" width="14" height="52" rx="3" fill="#3a4a5c"/>
+<circle cx="40" cy="22" r="26" fill="#26333f"/><circle cx="40" cy="22" r="9" fill="#101820"/>
+<circle cx="102" cy="22" r="26" fill="#26333f"/><circle cx="102" cy="22" r="9" fill="#101820"/>
+<circle cx="28" cy="78" r="6" fill="#e2492d"/>
+<text x="40" y="83" fill="#ffffff" font-family="Inter,sans-serif" font-size="13" font-weight="600">REC</text>
+</g>
+</svg>
+</div>
+</section>
+
+<section class="band" id="como">
+<div class="in">
+<h2>Cada alumno dirige su corto, y además rueda y escribe en los de sus compañeros</h2>
+<p>Trabajan en equipos de tres. Cada uno dirige un corto, hace la fotografía de otro y escribe el guion de un tercero, así que salen sabiendo cómo funciona un rodaje de verdad desde todos los puestos. Al apuntarse, cada alumno elige el puesto que más le tira.</p>
+<div class="roles">
+<div><strong>10</strong>plazas de dirección</div>
+<div><strong>10</strong>plazas de dirección de fotografía</div>
+<div><strong>10</strong>plazas de guion e interpretación</div>
+</div>
+<div class="days">
+<div class="day"><b>Días 1 a 3</b><span>Llegada y recorrido por el campus buscando localizaciones. Clases de guion, lenguaje de cine y cámara. Cada equipo cierra su historia: uno o dos personajes y una idea que quepa en un día de rodaje.</span></div>
+<div class="day"><b>Día 4</b><span>Llega el equipo técnico profesional: cámaras, luces y sonido. Rodaje de prueba para aprender a usarlo todo.</span></div>
+<div class="day"><b>Días 5 a 8 <span class="pill">Rodaje</span></b><span>Rodajes de los diez cortos, con profesionales acompañando a cada equipo. Por las tardes, masterclasses con gente del cine y la televisión.</span></div>
+<div class="day"><b>Días 9 y 10</b><span>Montaje, música y sonido. El último día, estreno de los diez cortos en una proyección para las familias.</span></div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="in">
+<h2>Lo que se lleva a casa</h2>
+<div class="cols">
+<div><h3>Un corto terminado</h3><p>Con su nombre en los créditos y una copia para enseñarlo, subirlo o presentarlo a festivales.</p></div>
+<div><h3>Una forma de trabajar</h3><p>Escribir, organizar, decidir en equipo y sacar adelante algo de principio a fin en diez días.</p></div>
+<div><h3>Un recorrido para su película</h3><p>Los cortos se registran y el mejor del campamento recibe apoyo de BELMAR para moverse por festivales y distribución.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band place" id="lugar">
+<div class="in">
+<h2>Un pueblo entero para rodar, junto al embalse de Puente Nuevo</h2>
+<p>El campamento se celebra en el Campus Puente Nuevo, en El Tiemblo (Ávila), a algo más de una hora de Madrid. Es un pueblo privado entre bosques y agua, a orillas del río Alberche, preparado para alojar grupos y para rodar. Los alumnos duermen en el propio campus y tienen todas las localizaciones a un paseo.</p>
+<div class="cols" style="margin-top:28px">
+<div><strong>27 casas</strong><small>y 148 habitaciones en el campus</small></div>
+<div><strong>Autobús</strong><small>de ida y vuelta desde Madrid, incluido</small></div>
+<div><strong>Pensión completa</strong><small>con monitores las 24 horas</small></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="in">
+<h2>Quién lo organiza</h2>
+<p>BELMAR es una productora audiovisual dirigida por Lupe Belmonte. Su forma de hacer cine se resume en «Cinema &amp; Humanism»: contar historias que miran a las personas y al lugar. El campamento lo dirigen Lupe Belmonte y Patricio, con profesionales en activo de dirección, fotografía, guion y montaje. Pronto anunciaremos los nombres de las masterclasses.</p>
+</div>
+</section>
+
+<section class="band alt" id="dudas">
+<div class="in">
+<h2>Dudas frecuentes</h2>
+<details><summary>¿Para qué edades es?</summary><p>Para adolescentes. Las edades exactas se anunciarán con la convocatoria; no hace falta experiencia previa en cine.</p></details>
+<details><summary>¿Cuándo es y cuánto cuesta?</summary><p>Será en verano de 2027. Las fechas y el precio se publicarán muy pronto: deja tus datos y te avisamos antes que a nadie.</p></details>
+<details><summary>¿Qué incluye el precio?</summary><p>Alojamiento y pensión completa, autobús desde Madrid, todo el material de cine, clases y masterclasses, monitores, seguro y la proyección final.</p></details>
+<details><summary>¿Quién cuida de los alumnos?</summary><p>Un equipo de monitores con titulación de tiempo libre está con ellos día y noche, además del equipo de cine.</p></details>
+<details><summary>¿Necesita traer cámara u ordenador?</summary><p>No. BELMAR pone las cámaras, las luces, el sonido y los equipos de montaje.</p></details>
+<details><summary>¿Qué pasa con los derechos del corto?</summary><p>Las familias firman una autorización de imagen y de uso del corto. El alumno aparece en los créditos y recibe su copia.</p></details>
+</div>
+</section>
+
+<section class="band" id="plaza">
+<div class="in">
+<h2>Apúntate a la lista de preinscripción</h2>
+<p>Las plazas se ofrecen por orden de inscripción. Deja tus datos y te avisaremos en cuanto se abran.</p>
+<form id="f">
+<div><label for="nombre">Nombre de la madre, padre o tutor</label><input id="nombre" required autocomplete="name"></div>
+<div><label for="correo">Correo electrónico</label><input id="correo" type="email" required autocomplete="email"></div>
+<div><label for="edad">Edad del alumno</label><select id="edad"><option>13</option><option>14</option><option selected>15</option><option>16</option><option>17</option><option>18</option></select></div>
+<div><label for="puesto">Puesto que más le interesa</label><select id="puesto"><option>Dirección</option><option>Dirección de fotografía</option><option>Guion e interpretación</option><option>Todavía no lo sabe</option></select></div>
+<div class="full"><label for="msg">¿Algo que quieras contarnos? (opcional)</label><textarea id="msg" rows="3"></textarea></div>
+<div class="full"><button class="cta" type="submit">Quiero que me aviséis</button></div>
+</form>
+<div id="ok" role="status">Gracias. Esto es una maqueta: en la web real, aquí quedaría guardada la preinscripción. No se ha enviado nada.</div>
+<p class="note" style="margin-top:16px">Borrador: el formulario todavía no guarda ni envía datos.</p>
+</div>
+</section>
+
+<footer class="band"><div class="in"><b>BELMAR Academy</b> · Un proyecto de BELMAR · Cinema &amp; Humanism · Campus Puente Nuevo, El Tiemblo (Ávila)</div></footer>
+
+<script>
+{
+const f=document.getElementById('f');
+f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block';f.reset()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BELMAR Academy, cuaderno</title>
+<meta name="claude:search" content="Cuaderno de trabajo de un campamento de verano de cine para adolescentes: comparativa de precios de campamentos de cine en Europa y Estados Unidos, propuesta de nombre y tono de marca, calculadora de presupuesto con alumnos, precio y descuento de alojamiento, y bitácora de avances. Página azul marino y blanca, estilo informe de proyecto o pitch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1117);--ink:light-dark(#101820,#eef1f4);--mut:light-dark(#55606b,#9aa6b2);--line:light-dark(#dfe3e7,#243040);--navy:#101820;--acc:light-dark(#e2492d,#ff6a4d);--soft:light-dark(#f2f4f6,#131c26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3vw,38px);font-weight:800}
+h3{font-size:19px;font-weight:700;line-height:1.25}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.hero{background:var(--navy);color:#fff}
+.hero .mut{color:#b7c1cc}
+.top{display:flex;gap:14px;align-items:center;margin-bottom:clamp(20px,3vw,40px);flex-wrap:wrap}
+.top img{width:40px;height:40px}
+.top b{font-family:Archivo,sans-serif;font-size:18px}
+.top span{color:#b7c1cc;font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.kpis{display:flex;flex-wrap:wrap;gap:24px 36px;margin-top:20px}
+.kpis div{display:flex;flex-direction:column}
+.kpis strong{font:800 34px/1 Archivo,sans-serif}
+.kpis small{font-size:14px;color:#b7c1cc;max-width:20ch}
+.kpis .hot strong{color:#ff7a5c}
+.ladder{display:flex;flex-direction:column;gap:7px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.row .lb{line-height:1.25}
+.row .lb small{display:block;color:#9fb0c0;font-size:13px}
+.bar{position:relative;height:24px;background:rgba(255,255,255,.07);border-radius:3px}
+.bar i{position:absolute;inset:0 auto 0 0;background:#6f8299;border-radius:3px}
+.bar em{position:absolute;top:2px;font-style:normal;font-weight:600;font-size:13px;white-space:nowrap}
+.row.es .bar i{background:#46586b}
+.row.us .bar i{background:#ff6a4d}
+.row.us .lb b{color:#ff7a5c}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+nav.scroll{display:flex;gap:8px;white-space:nowrap;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;text-decoration:none;padding:10px 14px;border-radius:999px;background:var(--soft);font-weight:500;font-size:15px}
+nav.scroll a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}
+.mut{color:var(--mut)}
+.note{font-size:14px;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut)}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.alt{background:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,40px)}
+.name{border-top:3px solid var(--ink);padding-top:14px}
+.name.pick{border-color:var(--acc)}
+.name .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);margin-bottom:6px}
+.sw{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.sw div{flex:1 1 120px;padding:46px 12px 10px;border-radius:4px;font-size:13px;border:1px solid var(--line)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:760px){.calc{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-weight:600;margin:18px 0 4px}
+label output{float:right;font-weight:700;color:var(--acc);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+.big{font:800 clamp(40px,6vw,64px)/1 Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.big.neg{color:var(--acc)}
+.res table td:last-child{text-align:right}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ink)}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.steps b{font-family:Archivo,sans-serif}
+footer{background:var(--navy);color:#b7c1cc;font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.steps li{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html{scroll-padding-top:72px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in">
+<div class="top"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOAAAADgCAYAAAAaLWrhAAAACXBIWXMAAAsSAAALEgHS3X78AAAJCklEQVR4nO3d7XHbVhqG4cc7+W9uBUYqMLcCYyuQOjBdQZQKrK1g5QqiVLBSBQYriFSBqQ7ECrg/XiKkZIkfAs55AJ77msnYEyc4yIzuHODg691qtRIAj3+4dwAoGQECRgQIGBEgYESAgBEBAkYECBgRIGBEgIARAQJGBAgYESBgRICAEQECRgQIGBEgYESAgBEBAkYECBgRIGBEgIARAQJGBAgYESBgRICAEQECRgQIGBEgYESAgBEBAkYECBgRIGBEgIARAQJGBAgYESBgRICAEQECRgQIGBEgYESAgBEBAkYECBgRIGBEgIARAQJGBAgYESBgRICA0S/uHUAWtaTz9e8bSXeSFqZ9wZZ3q9XKvQ/oX6VNdLWk98/+fLn++3cZ9wkvIMDTUWsT3McD/nkiHAACHK9Ku2e5Q32RdN3HDuF4BDgutY6b5Q7BTGhEgMNWqZ9Zbh8iNCHA4anV/yx3iPv1mI8ZxyweAfpVyjPLHeKbpAvj+MUhQI9anlnuEP9WXCtEBgSYR6XhzHL7zBX7iAwIMJ1a/c9y8/Wvn3ra3muYBTMhwP5U6n+We1CEcLP+tV0gmUr6q4ftv+ZWm1vXkBABdlMrzSzXBrfrssC1pM89jfmSf4oV0eS4Gfs4lfLNcvs0ShtgrdgnJESA+9XyzXK7ND3ty2umIsDkCPBnE0VwQ5jldlmst/uhh229pE60XWwhwI2p4ryqz+tyt5Iule4WrzulC7BKtF1sIcAwUcxMfV6fe1D6lcQ7SWeJtp0qbGzhlRRhqv4vji963p5rDCREgOO2cO8AuiFAwIgAx43n90aOAMeNO1VGjgDHbereAXRDgOM2Sbjt+4TbxhoB4jUc3mZAgONWJ9x2k3DbWCPAcUt5DsgKawYEOG51wm03CbeNNQIcrxS3z7VuxTlgFgQ4XrOE2+Y5wEwIcLxmiba7FAFmQ4DjNFO6w88rcfiZDQGOz0QRSQrLhNvGCwhwfC6Ubva7FLNfVgQ4LlNJXxNtey5mv+wIcDwmSrc4shQv4rUgwHFo31mT4j0t7bcBOfQ0IMBxuFK6ryhdiNvObHgr2rC1h50pPsayVFzO4JqfEQEOV3vYmWLma1+ZyMxnxiHoMNWKN56liO9WsZpKfANAgMPSXmT/rv6v9T0ovvt3LhZcBoMAh6NWzEq/Jdj2fxSvmm8SbBsdEKBfpQjju9K9Dn4qvvUwSAToUyk+BvND6T85fbYe50Z89WhQCDC/WhHCD3X/wOZc0hfFud03xXneLmeKmbYRIQ4Cn6gOteIHs0/3evrOlpnionfXlc17xcx5o5e/DXF3xBjt/Z9cCzQhwFCr/wClmJFu1P35vX3RbasUER4z3oPiSYjrY3cM3RBgqJUmwC6Oie65c0n/e8OYhJgZ54DDci/pd0m/Kg5fr/S2T5DdKM4Jj/VB0h/rMWdv+PdxJGbAUMs3Az5ocx626HG7E3X/hDUzYmLMgB4PihnqX4pztrfOdLs8qvsstj0j1h23hRcQYD7Po8vxGFAj6c8etvNBXL5IgkPQUCvNIehScfh2Ld/NzxPFDNbnvaVz8RxhL5gB02mfNHf/oD4qzuP69EnSX4r/sVQ9b7soBJjOnYYzQ1xp/10yb/FZ8d94qbTfKjxZBFiOWaLtvle8qe0u4RgniwDL0SjO3VJpV0wbcVh6MAIsy2WGMT4pbjTPMdboEWBZGuX79nt7WJryI6KjR4Dlyfn264+K1dLLjGOOCgGW51ppVkR3+aq41Y6V0mcIsEzXhjHPFIfARLiFAMt0bRr3o3j49wkCLNNC+RZjnvskPgTzNwIsl/NTZDPj2INCgOVqjGOfGcceFAIs10K+w1CJx5okEWDpnAsiXKAXAZauMY5dGcceDAIsW2McmxlQBIi0T0jswgV5ESB8Dw2n+uT2qBAgFu4dKBkBYiivzSgSAWLh3oGSESAW7h0oGQFCilcowoAAIXEeaEOAgBEBAkYECBgRIFxY+BEBwoeFHxEgYEWAcGncOzAEBAgp3lSW26NhzMEhQLhwDigChO/JdAIUAcLzZPpSHIJKIkB4Xg/YGMYcJAKE4xCUw881AoQjwMYw5iARYNkqxbfdc1qKAP9GgGWrDWM2hjEHiwDLVhvG5PuAWwiwbI7v9BHgFgIs11TS+8xjzsX1vycIsFwzw5jXhjEHjQDLNcs83lIcfv6EAMs0U/7Dzxtx+PkTAizTzDDmpWHMwSPA8lTK//zfXLyB+0UEWJ7LQsYcBQIsSyXpc+Yx5+Lul1cRYFmuDGPODGOOBgGWo5Z0lnnMb+LcbycCLEfu2W8pzv32IsAyXCj/N9ln4rrfXgR4+qbKPxPdirteDvKLewdOWKXND/6j4jUM7a+5TBT3X+a86+VBLLwcjADT+SDp6yt/dq9YnLhTLNG3cfbtSvkPPc/FoefB3q1WK/c+DEEt6bt5H+4VMbZ/df0hvpD0347bONYX8cTDUQgw1PIH+Fwb5I2Ov5A9k/RHv7uz15/i0PNoBBhqDS/Abe2jPI32P1VwqdcPfVMhvjciwFBr2AE+164ybsdYKc75cl9sJ74OCDDU6hbgg2JR5aVVzoniUsBE/S+IbD/kmvseT4n4OmMV9HgP2qxctquYx5gqZqt6/fsujwa9lyc8ifh6wQwYKkk/dvz5rTbnX4sE49dbfzm+1Xes3+W5sfvkEODGtZ7OJvP138v9KoWJNjGeK/+bq3dZKmY97nLpCQE+NVX84Kea6d6i3aeZ8l9U3zZf78PCuA8nhwDHpVLMirXyrXa2TzVwyJkAAY7XRBFjG2SK+z1vFXfULBJsGyLAU9KG2Md541wx6zUdt4M9CPA0VdoEWevw2ZHwMiPAMtTaLOZM9XSGXCpWe6/EoWZ2BFiuWvmfT8QzBAgY8UoKwIgAASMCBIwIEDAiQMCIAAEjAgSMCBAwIkDAiAABIwIEjAgQMCJAwIgAASMCBIwIEDAiQMCIAAEjAgSMCBAwIkDAiAABIwIEjAgQMCJAwIgAASMCBIwIEDAiQMCIAAEjAgSMCBAwIkDAiAABIwIEjAgQMCJAwIgAASMCBIwIEDAiQMCIAAEjAgSMCBAwIkDA6P/G18n0ZU6NWAAAAABJRU5ErkJggg==" alt="BELMAR"><b>BELMAR Academy</b><span>Cuaderno del campamento «Haz tu primer corto» · Puente Nuevo · borrador de trabajo, diciembre de 2026</span></div>
+<div class="grid">
+<div>
+<h1>En España no hay ningún campamento de cine de gama alta. Fuera, uno así cuesta de 2.000 a 8.000 €.</h1>
+<p class="mut">Los campamentos de cine españoles cuestan de 150 a 450 € por semana: son públicos o muy básicos. La gama alta está en Oxford, Londres, Suiza y Estados Unidos, y allí las familias pagan de 2.000 a 8.000 € por dos o tres semanas. BELMAR Academy puede ser la primera opción de lujo en España: un lugar espectacular en plena naturaleza, un corto terminado para cada alumno y el sello de una productora en activo.</p>
+<div class="kpis">
+<div class="hot"><strong>2.500–3.000 €</strong><small>precio recomendado por 10 días, todo incluido</small></div>
+<div><strong>~1.860 €</strong><small>precio mínimo para no perder dinero con 30 alumnos y sin descuento de Naturgy</small></div>
+<div><strong>148</strong><small>habitaciones en el Campus Puente Nuevo, repartidas en 27 casas</small></div>
+</div>
+</div>
+<div>
+<h3>Precio total por alumno en campamentos comparables</h3>
+<div class="ladder" id="ladder"></div>
+<p class="note" style="color:#9fb0c0;margin-top:12px">Precios en euros aproximados, convertidos de libras, dólares y francos suizos. Son de 2026 o de años anteriores: cada fila enlaza a su fuente más abajo.</p>
+</div>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Secciones">
+<a href="#competencia">Competencia</a><a href="#marca">Marca y tono</a><a href="#presupuesto">Presupuesto</a><a href="#esquema">Esquema</a><a href="#bitacora">Bitácora</a>
+</nav>
+
+<section class="band" id="competencia">
+<div class="in">
+<h2>Así trabaja la competencia: dos semanas, alojamiento incluido y un corto terminado</h2>
+<p>Casi todos los campamentos de gama alta repiten el mismo formato: de 14 a 18 años, de 2 a 3 semanas con alojamiento, grupos pequeños y un corto terminado con proyección final. Para venderse usan el prestigio de la escuela o de la ciudad (Oxford, Nueva York, Florencia). BELMAR Academy puede competir con otras tres bazas: la naturaleza y el lujo del lugar, profesores en activo y un recorrido real del corto, con registro en el ICA y distribución del mejor.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Campamento</th><th>Dónde</th><th>Edad</th><th>Duración</th><th>Precio</th><th>Lo que hay que saber</th></tr></thead>
+<tbody id="tabla"></tbody>
+</table>
+</div>
+<p class="note">Faltan precios de MovieCamp (Sos del Rey Católico), del curso de verano de la ESCAC y del Creators Lab de Playlab: están apuntados para confirmarlos. Playlab es para adultos, pero es el modelo de formato que queréis seguir.</p>
+</div>
+</section>
+
+<section class="band alt" id="marca">
+<div class="in">
+<h2>Marca elegida: «BELMAR Academy», con un lema en español</h2>
+<p>«Academy» suena internacional y de prestigio, y deja sitio para crecer más allá del verano (talleres, cursos online, otras sedes). El lema en español lo acerca a las familias de aquí. Lupe eligió BELMAR Academy el 24 de diciembre; las otras dos quedan como alternativas descartadas.</p>
+<div class="cols">
+<div class="name pick"><span class="tag">Recomendada</span><h3>BELMAR Academy</h3><p>Lema: «Tu primera película».<br>Paraguas para todo lo educativo de BELMAR. Funciona en España y fuera.</p></div>
+<div class="name"><h3>BELMAR Escuela de Verano</h3><p>Lema: «Haz tu primer corto».<br>Más cercana y fácil de entender, pero se queda en el verano y suena menos exclusiva.</p></div>
+<div class="name"><h3>BELMAR Summer Lab</h3><p>Lema: «Tu primera película, en diez días».<br>Recuerda al Creators Lab de Playlab. Muy de festival, pero puede sonar a curso para adultos.</p></div>
+</div>
+
+<h3 style="margin-top:40px">Tono de voz</h3>
+<div class="cols">
+<div><p><b>Con los chavales:</b> les hablamos como a cineastas, no como a niños. Frases cortas, de tú, con ilusión y sin cursilería. «Vas a dirigir tu primera película. Tu equipo, tu historia, tu plano».</p></div>
+<div><p><b>Con las familias:</b> claro y serio, con todo a la vista: qué incluye, quién cuida de sus hijos, qué se llevan a casa. «Diez días en plena naturaleza, con profesionales del cine, y un corto terminado con su nombre en los créditos».</p></div>
+<div><p><b>De fondo:</b> la firma de BELMAR, «Cinema & Humanism». El cine como forma de mirar a las personas y al lugar: el bosque que se quemó y se replanta, la energía limpia y el trabajo en equipo.</p></div>
+</div>
+
+<h3 style="margin-top:32px">Colores y letra</h3>
+<p>Sale de la marca de BELMAR: el azul corporativo de fondo, el blanco para el texto y un rojo coral de acento que recuerda al piloto rojo de «grabando». Títulos en Archivo y textos en Inter.</p>
+<div class="sw">
+<div style="background:#101820;color:#fff">Azul BELMAR #101820</div>
+<div style="background:#ffffff;color:#101820">Blanco #FFFFFF</div>
+<div style="background:#e2492d;color:#fff">Coral «REC» #E2492D</div>
+<div style="background:#2f5d46;color:#fff">Verde bosque #2F5D46, solo para fotos de naturaleza</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="presupuesto">
+<div class="in">
+<h2>El descuento de Naturgy es lo que más cambia las cuentas</h2>
+<p>El alojamiento es el gasto más grande: unos 24.000 € si Naturgy cobra 70 € por persona y noche. El campus no publica tarifas, así que el precio sale de la negociación con Edu. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
+<div class="calc">
+<div>
+<label for="al">Alumnos <output id="alO"></output></label>
+<input type="range" id="al" min="16" max="40" step="1" value="30">
+<label for="pr">Precio por alumno <output id="prO"></output></label>
+<input type="range" id="pr" min="1000" max="4500" step="100" value="2500">
+<label for="no">Precio de Naturgy por persona y noche <output id="noO"></output></label>
+<input type="range" id="no" min="30" max="120" step="5" value="70">
+<label for="de">Descuento o patrocinio de Naturgy <output id="deO"></output></label>
+<input type="range" id="de" min="0" max="100" step="5" value="0">
+<label for="pv">Comisión de Provocador sobre ventas <output id="pvO"></output></label>
+<input type="range" id="pv" min="0" max="30" step="1" value="15">
+<div class="presets">
+<button type="button" data-p="30,2500,70,0,15">Sin descuento</button>
+<button type="button" data-p="30,2500,70,50,15">Naturgy al 50 %</button>
+<button type="button" data-p="30,2500,70,100,15">Naturgy invita</button>
+<button type="button" data-p="24,3000,70,50,15">24 plazas a 3.000 €</button>
+</div>
+<p class="note" style="margin-top:16px">Se calcula con 10 días, 9 noches, 8 personas de equipo alojadas y un 10 % de imprevistos. Hay que confirmar con una gestoría si se cobra IVA, porque no está claro que el campamento esté exento.</p>
+</div>
+<div class="res">
+<p class="mut" style="margin:0">Bote para BELMAR</p>
+<div class="big" id="bote"></div>
+<p class="mut" id="eq"></p>
+<table><tbody id="desg"></tbody></table>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="esquema">
+<div class="in">
+<h2>30 plazas, 10 cortos, y cada alumno pasa por tres puestos</h2>
+<div class="cols">
+<div><h3>Plazas</h3><p>Al apuntarse, cada alumno elige su puesto preferido: 10 plazas de dirección, 10 de fotografía y 10 de guion o actuación. Se dan por orden de inscripción y hay lista de espera. Si la lista crece, se sube el precio o se abre un segundo turno.</p></div>
+<div><h3>Cortos</h3><p>10 equipos de 3. Cada alumno dirige un corto, hace la fotografía de otro y escribe el guion de un tercero, y todos pueden actuar en los de los demás. Cada corto dura de 1 a 15 minutos, tiene 1 o 2 personajes y se rueda en un solo día.</p></div>
+<div><h3>Diez días</h3><p>Días 1 a 3: recorrer el campus, idea y guion. Día 4: llega el equipo técnico y se hace un rodaje de prueba. Días 5 a 8: rodajes. Días 9 y 10: montaje y proyección final para las familias. Hay 4 masterclasses repartidas por el camino.</p></div>
+</div>
+<p class="note">El programa detallado, el presupuesto partida a partida y las tareas están en el proyecto de Notion «Campamento: BELMAR escuela de verano (Puente Nuevo)».</p>
+</div>
+</section>
+
+<section class="band" id="bitacora">
+<div class="in">
+<h2>Bitácora: qué se ha hecho y qué viene</h2>
+<ul class="steps" id="log"></ul>
+<p class="note" style="margin-top:20px">Regla fija: Claude investiga, redacta y propone, pero nunca envía un correo. Todo lo que haya que mandar queda como borrador para que lo revise Lupe.</p>
+</div>
+</section>
+
+<footer class="band"><div class="in">BELMAR · Cinema &amp; Humanism · Documento interno de trabajo. Los precios de la competencia son aproximados y hay que confirmarlos antes de usarlos en público.</div></footer>
+
+<script>
+{
+const C=[
+{n:'Oxford Royale, Film Academy',w:'Oxford, Reino Unido',e:'16–18',d:'2 semanas',p:8200,t:'6.995 £ con alojamiento',x:'El más caro de los de cine. Ruedan y montan un corto, y aprenden Final Cut.',u:'https://www.oxford-royale.com/oxford-summer-school/film-academy-16-18'},
+{n:'Lite Regal, Film Academy',w:'Oxford, Cambridge y Londres',e:'15–18',d:'2 semanas',p:7000,t:'5.995 £ con alojamiento',x:'Vende sobre todo el nombre de Oxford y Cambridge.',u:'https://www.literegal.co.uk/summer-school/courses-ages-15-18/film-academy/'},
+{n:'Interlochen, cine',w:'Michigan, EE. UU.',e:'14–18',d:'3 semanas',p:6500,t:'7.265 $ con alojamiento',x:'Internado de artes en un bosque junto a un lago: el más parecido en ambiente.',u:'https://www.immerse.education/knowledge-base/15-film-summer-camps-for-high-school-students'},
+{n:'Les Elfes (multiaventura)',w:'Verbier, Suiza',e:'8–18',d:'2 semanas',p:5000,t:'4.750–6.500 CHF',x:'No es de cine: sirve de referencia de campamento de lujo en la montaña.',u:'https://www.leselfes.com/summer-camp/'},
+{n:'UNCSA, cine',w:'Carolina del Norte, EE. UU.',e:'15–18',d:'por confirmar',p:4800,t:'5.329 $ con alojamiento',x:'Escuela de arte pública con mucho prestigio en cine.',u:'https://collegegazette.com/best-film-summer-programs-for-high-school-students/'},
+{n:'NYFA, 3 semanas',w:'Los Ángeles, Florencia y otras',e:'14–17',d:'3 semanas',p:4100,t:'4.525 $, alojamiento aparte',x:'La marca de escuela de cine más conocida; varias ciudades.',u:'https://www.nyfa.edu/youth-program/3-week-summer-filmmaking-camp-for-teens/'},
+{n:'Central Film School',w:'Londres, Reino Unido',e:'14–17',d:'2 semanas',p:3850,t:'3.295 £ con alojamiento',x:'El precio ha subido unas 800 £ desde 2024.',u:'https://www.centralfilmschool.com/summer-camp?hsLang=en'},
+{n:'BELMAR Academy',w:'Puente Nuevo, Ávila',e:'por decidir',d:'10 días',p:2750,t:'objetivo 2.500–3.000 €',x:'Naturaleza y lujo, un corto terminado, registro en el ICA y distribución del mejor.',u:'',us:1},
+{n:'Young Film Academy',w:'Reino Unido',e:'adolescentes',d:'2 semanas',p:2000,t:'1.690 £ con alojamiento',x:'Dato de 2025.',u:'https://www.summerschoolsineurope.eu/?p=20830'},
+{n:'NYFA, 1 semana',w:'Florencia y París',e:'14–17',d:'1 semana',p:1550,t:'1.725 $, alojamiento aparte',x:'Formato corto en ciudades europeas.',u:'https://www.nyfa.edu/youth-program/1-week-summer-film-camp-for-teens/'},
+{n:'Ohio University, cine',w:'Ohio, EE. UU.',e:'14–18',d:'por confirmar',p:1500,t:'1.670 $ con alojamiento',x:'Universitario, con becas.',u:'https://collegegazette.com/best-film-summer-programs-for-high-school-students/'},
+{n:'SCAC, campamento de cine',w:'Cataluña',e:'adolescentes',d:'por confirmar',p:1500,t:'unos 1.500 €',x:'Precio que recuerda Lupe; está por confirmar.',u:'',es:1},
+{n:'Cinema Camp',w:'Castilla y León',e:'12–17',d:'7 días',p:420,t:'322–420 € con alojamiento',x:'Muy básico, con rodaje de corto.',u:'https://cinemacamp.es/',es:1},
+{n:'Cine y aventura',w:'El Escorial, Madrid',e:'13–18',d:'11 días',p:150,t:'150 €, público',x:'Lo organiza la Comunidad de Madrid, subvencionado.',u:'https://www.comunidad.madrid/actividades/2026/cine-aventura-ii-2026',es:1}
+];
+const eu=n=>new Intl.NumberFormat('es-ES',{useGrouping:'always'}).format(n)+' €';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const max=8200;
+document.getElementById('ladder').innerHTML=C.map(c=>{const w=Math.max(c.p/max*100,2);const lab=c.us?'2.500–3.000 €':'~'+eu(c.p);const inside=w>45;return `<div class="row${c.us?' us':''}${c.es?' es':''}"><div class="lb"><b>${esc(c.n)}</b><small>${esc(c.d)}</small></div><div class="bar"><i style="width:${w}%"></i><em style="${inside?`right:${100-w}%;padding-right:8px;color:#fff`:`left:calc(${w}% + 8px)`}">${lab}</em></div></div>`}).join('');
+document.getElementById('tabla').innerHTML=C.filter(c=>!c.us).map(c=>`<tr><td>${c.u?`<a href="${esc(c.u)}">${esc(c.n)}</a>`:esc(c.n)}</td><td>${esc(c.w)}</td><td class="n">${esc(c.e)}</td><td class="n">${esc(c.d)}</td><td>${esc(c.t)}</td><td>${esc(c.x)}</td></tr>`).join('');
+
+const L=[
+{f:'9 dic 2026',t:'Grabación de la conversación con Patricio y transcripción. Primera ficha del proyecto en Notion.'},
+{f:'24 dic 2026',t:'Estudio de precios en España, primer presupuesto y esquema de plazas y cortos (en Notion). 10 tareas del proyecto apuntadas.'},
+{f:'24 dic 2026',t:'Competencia internacional, propuesta de marca «BELMAR Academy» y tono de voz, y calculadora con el descuento de Naturgy: este cuaderno.'},
+{f:'24 dic 2026',t:'Nombre elegido: BELMAR Academy. Comisión de Provocador añadida a la calculadora. Primera versión de la web para familias.'},
+{f:'Siguiente',t:'Dossier de patrocinio conjunto para Provocador y Naturgy. Después: borrador del correo a Falco y programa detallado.'},
+{f:'Más adelante',t:'Programa detallado con horarios, borrador de las bases y del contrato de cesión de derechos (a partir de los de Playlab), y dossier para las familias.'}
+];
+document.getElementById('log').innerHTML=L.map(l=>`<li><b>${esc(l.f)}</b><span>${esc(l.t)}</span></li>`).join('');
+
+const $=i=>document.getElementById(i);
+const FIX=[['Alquiler de equipo (10 kits, 5 días)',6000],['Lupe y Patricio',6000],['Producción y logística',1000],['Monitores y asistentes',1500],['Masterclasses',2800],['Autobús desde Madrid',1000],['Seguros',750],['Diseño y material de comunicación',2000],['Inversión en anuncios (Google y redes)',3000],['Material y proyección',800],['Premio de distribución',5000]];
+function calc(){
+ const a=+$('al').value,p=+$('pr').value,n=+$('no').value,d=+$('de').value,c=+$('pv').value;
+ $('alO').textContent=a;$('prO').textContent=eu(p);$('noO').textContent=eu(n);$('deO').textContent=d+' %';$('pvO').textContent=c+' %';
+ const aloj=Math.round((a+8)*9*n*(1-d/100));
+ const items=[['Alojamiento y comida',aloj],...FIX];
+ const ing=a*p,com=Math.round(ing*c/100),sub=items.reduce((s,i)=>s+i[1],0),imp=Math.round(sub*.1),tot=sub+imp+com,b=ing-tot;
+ $('bote').textContent=(b<0?'−':'')+eu(Math.abs(b));$('bote').classList.toggle('neg',b<0);
+ $('eq').textContent=`Ingresos: ${eu(ing)} · Gastos: ${eu(tot)} · Precio mínimo para no perder: ${eu(Math.ceil((sub+imp)/(1-c/100)/a/10)*10)} por alumno`;
+ $('desg').innerHTML=[...items,['Imprevistos (10 %)',imp],[`Provocador: promoción y Google Ads (${c} %)`,com]].map(i=>`<tr><td>${i[0]}</td><td class="n">${eu(i[1])}</td></tr>`).join('')+`<tr><td><b>Total de gastos</b></td><td class="n"><b>${eu(tot)}</b></td></tr>`;
+}
+['al','pr','no','de','pv'].forEach(i=>$(i).addEventListener('input',calc));
+document.querySelectorAll('[data-p]').forEach(bt=>bt.addEventListener('click',()=>{const v=bt.dataset.p.split(',');['al','pr','no','de','pv'].forEach((i,k)=>$(i).value=v[k]);calc()}));
+calc();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
