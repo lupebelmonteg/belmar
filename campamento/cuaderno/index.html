@@ -93,7 +93,7 @@ html{scroll-padding-top:72px}
 <h1>En España no hay ningún campamento de cine de gama alta. Fuera, uno así cuesta de 2.000 a 8.000 €.</h1>
 <p class="mut">Los campamentos de cine españoles cuestan de 150 a 450 € por semana: son públicos o muy básicos. La gama alta está en Oxford, Londres, Suiza y Estados Unidos, y allí las familias pagan de 2.000 a 8.000 € por dos o tres semanas. BELMAR Academy puede ser la primera opción de lujo en España: un lugar espectacular en plena naturaleza, un corto terminado para cada alumno y el sello de una productora en activo.</p>
 <div class="kpis">
-<div class="hot"><strong>3.000–3.500 €</strong><small>precio que se baraja por 10 días, todo incluido</small></div>
+<div class="hot"><strong>3.900 €</strong><small>precio elegido por 10 días, todo incluido</small></div>
 <div><strong>~2.330 €</strong><small>precio mínimo para no perder dinero con 30 alumnos, Provocador al 15 % y sin descuento de Naturgy</small></div>
 <div><strong>148</strong><small>habitaciones en el Campus Puente Nuevo, repartidas en 27 casas</small></div>
 </div>
@@ -127,8 +127,8 @@ html{scroll-padding-top:72px}
 
 <section class="band" id="lujo">
 <div class="in">
-<h2>Si nos comparan con el verano de lujo, y no solo con el cine, 3.500 € tiene sentido</h2>
-<p>Una familia con mucho dinero no elige solo entre campamentos de cine: elige entre un internado suizo, una travesía en velero, un campamento de idiomas en Marbella o el nuestro. Para compararlos todos, aquí va el precio por día. A 3.500 € por 10 días, BELMAR Academy costaría 350 € al día: lo mismo que la goleta de Gimeloos en Ibiza, un campamento español para adolescentes. Más que los idiomas en Marbella y menos que los veleros del Caribe o los internados suizos.</p>
+<h2>Precio elegido: 3.900 €, por encima de la goleta de Gimeloos</h2>
+<p>Una familia con mucho dinero no elige solo entre campamentos de cine: elige entre un internado suizo, una travesía en velero, un campamento de idiomas en Marbella o el nuestro. Para compararlos todos, aquí va el precio por día. Lupe ha fijado 3.900 € por 10 días: 390 € al día, por encima de la goleta de Gimeloos en Ibiza (356 € al día), el campamento español para adolescentes más caro que hemos encontrado. Queda a la altura de los veleros del Caribe y por debajo de los internados suizos.</p>
 <div class="ladder2" id="ladder2"></div>
 <p class="note">Precio por día aproximado, en euros, convertido de francos suizos, dólares y libras. El campamento en barco que vio Lupe es Gimeloos (Valencia): 14–17 años, 8 días en la goleta Cervantes Saavedra, 2.850 € (3.200 € para no residentes), precio de la temporada pasada según SEK. Fuentes: <a href="https://cursosdeverano.sek.es/en/international-experiences/la-goleta/gimeloos/">Gimeloos en SEK</a>, <a href="https://www.swiss-camps.org/le-rosey-summer-camps-switzerland">Le Rosey</a> (cifras de terceros, sin tarifa oficial de 2026), <a href="https://www.actionquest.com/adventures/liberty-250/">ActionQuest</a>, <a href="https://summercamphub.com/sailing-summer-camps/">ActionQuest Nova</a>, <a href="https://www.gobroadreach.com/programs/middle-school-sailing-camp/">Broadreach</a>, <a href="https://www.leselfes.com/summer-camp/">Les Elfes</a>, <a href="https://www.oxford-royale.com/oxford-summer-school/film-academy-16-18">Oxford Royale</a>, <a href="https://trekking.gr/en/camps/teen-sailing-camp-sporades">velero en Grecia</a>, <a href="https://www.tuttinbarca.ch/en/camps">Tuttinbarca</a>, <a href="https://www.donquijote.org/summer-camps/marbella-centro/">Don Quijote Marbella</a>, <a href="https://smapse.com/catalog/marbella/holidays-camps-for-children/summer/">Sotogrande</a>, <a href="https://xpert-camps.com/campamento-nautico/">náutico en el Mar Menor</a>.</p>
 </div>
@@ -168,10 +168,12 @@ html{scroll-padding-top:72px}
 <p>El alojamiento es el gasto más grande: unos 24.000 € si Naturgy cobra 70 € por persona y noche. El campus no publica tarifas, así que el precio sale de la negociación con Edu. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
 <div class="calc">
 <div>
+<label for="du">Duración <output id="duO"></output></label>
+<input type="range" id="du" min="7" max="14" step="1" value="10">
 <label for="al">Alumnos <output id="alO"></output></label>
 <input type="range" id="al" min="16" max="40" step="1" value="30">
 <label for="pr">Precio por alumno <output id="prO"></output></label>
-<input type="range" id="pr" min="1000" max="4500" step="100" value="2500">
+<input type="range" id="pr" min="1000" max="6500" step="100" value="3900">
 <label for="no">Precio de Naturgy por persona y noche <output id="noO"></output></label>
 <input type="range" id="no" min="30" max="120" step="5" value="70">
 <label for="de">Descuento o patrocinio de Naturgy <output id="deO"></output></label>
@@ -179,13 +181,13 @@ html{scroll-padding-top:72px}
 <label for="pv">Comisión de Provocador sobre ventas <output id="pvO"></output></label>
 <input type="range" id="pv" min="0" max="30" step="1" value="15">
 <div class="presets">
-<button type="button" data-p="30,2500,70,0,15">Sin descuento</button>
-<button type="button" data-p="30,2500,70,50,15">Naturgy al 50 %</button>
-<button type="button" data-p="30,3000,70,0,15">3.000 €</button>
-<button type="button" data-p="30,3500,70,0,15">3.500 €</button>
-<button type="button" data-p="30,3500,70,50,15">3.500 € y Naturgy al 50 %</button>
+<button type="button" data-p="30,3900,70,0,15,10">10 días a 3.900 €</button>
+<button type="button" data-p="30,5400,70,0,15,14">2 semanas a 5.400 €</button>
+<button type="button" data-p="24,3900,70,0,15,10">10 días, solo 24 plazas</button>
+<button type="button" data-p="30,3900,70,50,15,10">10 días y Naturgy al 50 %</button>
+<button type="button" data-p="20,3900,70,0,15,10">Peor caso: 20 plazas</button>
 </div>
-<p class="note" style="margin-top:16px">Se calcula con 10 días, 9 noches, 8 personas de equipo alojadas y un 10 % de imprevistos. Hay que confirmar con una gestoría si se cobra IVA, porque no está claro que el campamento esté exento.</p>
+<p class="note" style="margin-top:16px">Se calcula con una noche menos que días, 8 personas de equipo alojadas, equipo y sueldos proporcionales a los días, la cámara analógica de regalo (unos 70 € por alumno) y un 10 % de imprevistos. Hay que confirmar con una gestoría si se cobra IVA, porque no está claro que el campamento esté exento.</p>
 </div>
 <div class="res">
 <p class="mut" style="margin:0">Bote para BELMAR</p>
@@ -205,6 +207,7 @@ html{scroll-padding-top:72px}
 <div><h3>Cortos</h3><p>10 equipos de 3. Cada alumno dirige un corto, hace la fotografía de otro y escribe el guion de un tercero, y todos pueden actuar en los de los demás. Cada corto dura de 1 a 15 minutos, tiene 1 o 2 personajes y se rueda en un solo día.</p></div>
 <div><h3>Diez días</h3><p>Días 1 a 3: recorrer el campus, idea y guion. Día 4: llega el equipo técnico y se hace un rodaje de prueba. Días 5 a 8: rodajes. Días 9 y 10: montaje y proyección final para las familias. Hay 4 masterclasses repartidas por el camino.</p></div>
 </div>
+<div style="margin-top:28px"><h3>El regalo: una cámara analógica con un solo carrete</h3><p>Cada alumno recibe al llegar una cámara de 35 mm con un carrete de 36 fotos para todo el campamento. Al tener solo 36 disparos, cada foto se piensa: es un ejercicio para construir su ojo crítico. El último día se revelan y se exponen junto a la proyección de los cortos. Coste estimado: unos 70 € por alumno (cámara sencilla de paso universal unos 40 €, carrete unos 10–12 € y revelado con escaneo unos 15 €). Ojo: hay cámaras de medio formato, como la Kodak Ektar H35, que sacan 72 fotos de un carrete de 36; para mantener el límite de 36 conviene una de formato completo.</p></div>
 <p class="note">El programa detallado, el presupuesto partida a partida y las tareas están en el proyecto de Notion «Campamento: BELMAR escuela de verano (Puente Nuevo)».</p>
 </div>
 </section>
@@ -229,7 +232,7 @@ const C=[
 {n:'UNCSA, cine',w:'Carolina del Norte, EE. UU.',e:'15–18',d:'por confirmar',p:4800,t:'5.329 $ con alojamiento',x:'Escuela de arte pública con mucho prestigio en cine.',u:'https://collegegazette.com/best-film-summer-programs-for-high-school-students/'},
 {n:'NYFA, 3 semanas',w:'Los Ángeles, Florencia y otras',e:'14–17',d:'3 semanas',p:4100,t:'4.525 $, alojamiento aparte',x:'La marca de escuela de cine más conocida; varias ciudades.',u:'https://www.nyfa.edu/youth-program/3-week-summer-filmmaking-camp-for-teens/'},
 {n:'Central Film School',w:'Londres, Reino Unido',e:'14–17',d:'2 semanas',p:3850,t:'3.295 £ con alojamiento',x:'El precio ha subido unas 800 £ desde 2024.',u:'https://www.centralfilmschool.com/summer-camp?hsLang=en'},
-{n:'BELMAR Academy',w:'Puente Nuevo, Ávila',e:'por decidir',d:'10 días',p:3250,t:'objetivo 3.000–3.500 €',x:'Naturaleza y lujo, un corto terminado, registro en el ICA y distribución del mejor.',u:'',us:1},
+{n:'BELMAR Academy',w:'Puente Nuevo, Ávila',e:'por decidir',d:'10 días',p:3900,t:'3.900 €, precio elegido',x:'Naturaleza y lujo, un corto terminado, registro en el ICA y distribución del mejor.',u:'',us:1},
 {n:'Young Film Academy',w:'Reino Unido',e:'adolescentes',d:'2 semanas',p:2000,t:'1.690 £ con alojamiento',x:'Dato de 2025.',u:'https://www.summerschoolsineurope.eu/?p=20830'},
 {n:'NYFA, 1 semana',w:'Florencia y París',e:'14–17',d:'1 semana',p:1550,t:'1.725 $, alojamiento aparte',x:'Formato corto en ciudades europeas.',u:'https://www.nyfa.edu/youth-program/1-week-summer-film-camp-for-teens/'},
 {n:'Ohio University, cine',w:'Ohio, EE. UU.',e:'14–18',d:'por confirmar',p:1500,t:'1.670 $ con alojamiento',x:'Universitario, con becas.',u:'https://collegegazette.com/best-film-summer-programs-for-high-school-students/'},
@@ -240,7 +243,7 @@ const C=[
 const eu=n=>new Intl.NumberFormat('es-ES',{useGrouping:'always'}).format(n)+' €';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const max=8200;
-document.getElementById('ladder').innerHTML=C.map(c=>{const w=Math.max(c.p/max*100,2);const lab=c.us?'3.000–3.500 €':'~'+eu(c.p);const inside=w>45;return `<div class="row${c.us?' us':''}${c.es?' es':''}"><div class="lb"><b>${esc(c.n)}</b><small>${esc(c.d)}</small></div><div class="bar"><i style="width:${w}%"></i><em style="${inside?`right:${100-w}%;padding-right:8px;color:#fff`:`left:calc(${w}% + 8px)`}">${lab}</em></div></div>`}).join('');
+document.getElementById('ladder').innerHTML=C.map(c=>{const w=Math.max(c.p/max*100,2);const lab=c.us?'3.900 €':'~'+eu(c.p);const inside=w>45;return `<div class="row${c.us?' us':''}${c.es?' es':''}"><div class="lb"><b>${esc(c.n)}</b><small>${esc(c.d)}</small></div><div class="bar"><i style="width:${w}%"></i><em style="${inside?`right:${100-w}%;padding-right:8px;color:#fff`:`left:calc(${w}% + 8px)`}">${lab}</em></div></div>`}).join('');
 const D=[
 ['Le Rosey, internado suizo','Suiza · 3 semanas · ~14.400 €',690],
 ['Oxford Royale, cine','Oxford · 2 semanas · ~8.200 €',585],
@@ -248,8 +251,7 @@ const D=[
 ['Les Elfes, aventura de lujo','Suiza · 2 semanas · 5.100–7.000 €',430],
 ['Broadreach, velero','Caribe · 12 días · ~4.600 €',380],
 ['Gimeloos, «Todos a bordo» en goleta','Ibiza y Formentera · 8 días · 2.850 €',356],
-['BELMAR Academy a 3.500 €','Puente Nuevo · 10 días',350,1],
-['BELMAR Academy a 3.000 €','Puente Nuevo · 10 días',300,1],
+['BELMAR Academy a 3.900 €','Puente Nuevo · 10 días · precio elegido',390,1],
 ['ActionQuest, travesía 40 días','Caribe–Nueva York · ~11.900 €',300],
 ['Velero para adolescentes','Grecia · 8 días · 1.670 €',210],
 ['Tuttinbarca, velero','Corfú · 1 semana · 1.290 €',185],
@@ -264,26 +266,26 @@ const L=[
 {f:'24 dic 2026',t:'Estudio de precios en España, primer presupuesto y esquema de plazas y cortos (en Notion). 10 tareas del proyecto apuntadas.'},
 {f:'24 dic 2026',t:'Competencia internacional, propuesta de marca «BELMAR Academy» y tono de voz, y calculadora con el descuento de Naturgy: este cuaderno.'},
 {f:'24 dic 2026',t:'Nombre elegido: BELMAR Academy. Comisión de Provocador añadida a la calculadora. Primera versión de la web para familias.'},
-{f:'24 dic 2026',t:'Comparativa con el verano de lujo (internados suizos, veleros, idiomas en Marbella) por precio al día. Lupe plantea subir a 3.500 €. Encontrado Gimeloos: 2.850 € por 8 días en goleta, el mismo precio por día.'},
+{f:'24 dic 2026',t:'Comparativa con el verano de lujo (internados suizos, veleros, idiomas en Marbella) por precio al día. Lupe plantea subir a 3.500 €. Encontrado Gimeloos: 2.850 € por 8 días en goleta. Lupe fija el precio en 3.900 €, por encima de Gimeloos. Nueva idea: cámara analógica de regalo con un carrete de 36 fotos; la calculadora ya compara 10 días y 2 semanas.'},
 {f:'Siguiente',t:'Dossier de patrocinio conjunto para Provocador y Naturgy. Después: borrador del correo a Falco y programa detallado.'},
 {f:'Más adelante',t:'Programa detallado con horarios, borrador de las bases y del contrato de cesión de derechos (a partir de los de Playlab), y dossier para las familias.'}
 ];
 document.getElementById('log').innerHTML=L.map(l=>`<li><b>${esc(l.f)}</b><span>${esc(l.t)}</span></li>`).join('');
 
 const $=i=>document.getElementById(i);
-const FIX=[['Alquiler de equipo (10 kits, 5 días)',6000],['Lupe y Patricio',6000],['Producción y logística',1000],['Monitores y asistentes',1500],['Masterclasses',2800],['Autobús desde Madrid',1000],['Seguros',750],['Diseño y material de comunicación',2000],['Inversión en anuncios (Google y redes)',3000],['Material y proyección',800],['Premio de distribución',5000]];
+const FIX=[['Alquiler de equipo de cine',6000,1],['Lupe y Patricio',6000,1],['Producción y logística',1000,1],['Monitores y asistentes',1500,1],['Masterclasses',2800],['Autobús desde Madrid',1000],['Seguros',750,1],['Diseño y material de comunicación',2000],['Inversión en anuncios (Google y redes)',3000],['Material y proyección',800],['Premio de distribución',5000]];
 function calc(){
- const a=+$('al').value,p=+$('pr').value,n=+$('no').value,d=+$('de').value,c=+$('pv').value;
- $('alO').textContent=a;$('prO').textContent=eu(p);$('noO').textContent=eu(n);$('deO').textContent=d+' %';$('pvO').textContent=c+' %';
- const aloj=Math.round((a+8)*9*n*(1-d/100));
- const items=[['Alojamiento y comida',aloj],...FIX];
+ const t=+$('du').value,a=+$('al').value,p=+$('pr').value,n=+$('no').value,d=+$('de').value,c=+$('pv').value;
+ $('duO').textContent=t+' días';$('alO').textContent=a;$('prO').textContent=eu(p);$('noO').textContent=eu(n);$('deO').textContent=d+' %';$('pvO').textContent=c+' %';
+ const aloj=Math.round((a+8)*(t-1)*n*(1-d/100));
+ const items=[[`Alojamiento y comida (${t-1} noches)`,aloj],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Regalo: cámara analógica, carrete de 36 y revelado',a*70]];
  const ing=a*p,com=Math.round(ing*c/100),sub=items.reduce((s,i)=>s+i[1],0),imp=Math.round(sub*.1),tot=sub+imp+com,b=ing-tot;
  $('bote').textContent=(b<0?'−':'')+eu(Math.abs(b));$('bote').classList.toggle('neg',b<0);
- $('eq').textContent=`Ingresos: ${eu(ing)} · Gastos: ${eu(tot)} · Precio mínimo para no perder: ${eu(Math.ceil((sub+imp)/(1-c/100)/a/10)*10)} por alumno`;
+ $('eq').textContent=`Ingresos: ${eu(ing)} · Gastos: ${eu(tot)} · Precio por día: ${eu(Math.round(p/t))} · Precio mínimo para no perder: ${eu(Math.ceil((sub+imp)/(1-c/100)/a/10)*10)} por alumno`;
  $('desg').innerHTML=[...items,['Imprevistos (10 %)',imp],[`Provocador: promoción y Google Ads (${c} %)`,com]].map(i=>`<tr><td>${i[0]}</td><td class="n">${eu(i[1])}</td></tr>`).join('')+`<tr><td><b>Total de gastos</b></td><td class="n"><b>${eu(tot)}</b></td></tr>`;
 }
-['al','pr','no','de','pv'].forEach(i=>$(i).addEventListener('input',calc));
-document.querySelectorAll('[data-p]').forEach(bt=>bt.addEventListener('click',()=>{const v=bt.dataset.p.split(',');['al','pr','no','de','pv'].forEach((i,k)=>$(i).value=v[k]);calc()}));
+['du','al','pr','no','de','pv'].forEach(i=>$(i).addEventListener('input',calc));
+document.querySelectorAll('[data-p]').forEach(bt=>bt.addEventListener('click',()=>{const v=bt.dataset.p.split(',');['al','pr','no','de','pv','du'].forEach((i,k)=>$(i).value=v[k]);calc()}));
 calc();
 }
 </script>
