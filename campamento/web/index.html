@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1117);--ink:light-dark(#101820,#eef1f4);--mut:light-dark(#55606b,#9aa6b2);--line:light-dark(#dfe3e7,#243040);--navy:#101820;--acc:light-dark(#e2492d,#ff6a4d);--soft:light-dark(#f2f4f6,#131c26)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1117);--ink:light-dark(#101820,#eef1f4);--mut:light-dark(#55606b,#9aa6b2);--line:light-dark(#dfe3e7,#243040);--navy:#101820;--acc:light-dark(#101820,#e6ebf0);--soft:light-dark(#f2f4f6,#131c26)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -20,14 +20,15 @@ p{margin:0 0 1em;max-width:62ch}
 a{color:inherit}
 .band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .in{max-width:1240px;margin:auto}
-.draft{background:var(--acc);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+.draft{background:#0b0c0c;color:#fff;text-align:center;font-size:14px;padding:8px 16px}
 header.nav{background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);flex-wrap:wrap}
 header.nav .brand{display:flex;align-items:center;gap:10px;font:800 19px Archivo,sans-serif;text-decoration:none}
 header.nav img{width:34px;height:34px}
 header.nav nav{display:flex;gap:6px;flex-wrap:wrap}
 header.nav nav a{text-decoration:none;font-size:15px;padding:10px 12px;color:#d5dde5}
-.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:Inter,sans-serif}
-.cta.ghost{background:transparent;border:1px solid #ffffff66}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:Inter,sans-serif}
+.cta.ghost{background:transparent;border:1px solid #ffffff66;color:#fff}
+.hero .cta:not(.ghost),header .cta:not(.ghost){background:#fff;color:#101820}
 .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
 .hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
 @media(max-width:860px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
@@ -43,16 +44,16 @@ svg.scene{width:100%;height:auto;display:block;border-radius:6px}
 .days{display:grid;gap:0;margin-top:24px}
 .day{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
 .day b{font-family:Archivo,sans-serif;font-size:18px}
-.day .pill{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--acc);color:#fff;margin-left:6px;vertical-align:2px}
+.day .pill{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--ink);color:var(--bg);margin-left:6px;vertical-align:2px}
 @media(max-width:560px){.day{grid-template-columns:minmax(0,1fr);gap:4px}}
 .roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
 @media(max-width:640px){.roles{grid-template-columns:minmax(0,1fr)}}
 .roles div{background:var(--navy);color:#fff;padding:20px;border-radius:6px}
-.roles strong{font:800 40px/1 Archivo,sans-serif;color:#ff7a5c;display:block}
-.place{background:#1d3a2c;color:#fff}
-.place p{color:#cfe0d5}
+.roles strong{font:800 40px/1 Archivo,sans-serif;color:#ffffff;display:block}
+.place{background:#0b0c0c;color:#fff}
+.place p{color:#d6dde4}
 .place .cols strong{font:800 34px/1 Archivo,sans-serif;display:block}
-.place .cols small{color:#a9c4b2}
+.place .cols small{color:#b7c1cc}
 details{border-top:1px solid var(--line);padding:16px 0}
 details summary{font-weight:600;cursor:pointer;font-size:17px;min-height:28px}
 details p{margin:10px 0 0}
@@ -92,17 +93,17 @@ html{scroll-padding-top:20px}
 </div>
 <svg class="scene" viewBox="0 0 640 460" role="img" aria-label="Ilustración: una cámara de cine en un trípode frente a un bosque y un embalse al atardecer">
 <defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2a3a"/><stop offset="1" stop-color="#e8775a"/></linearGradient>
-<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9775e"/><stop offset="1" stop-color="#22344a"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2a3a"/><stop offset="1" stop-color="#46586b"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#46586b"/><stop offset="1" stop-color="#22344a"/></linearGradient>
 </defs>
 <rect width="640" height="460" fill="url(#sky)"/>
-<circle cx="440" cy="250" r="46" fill="#ffc9a1"/>
-<path d="M0 250 Q120 190 230 230 T470 215 T640 235 V300 H0Z" fill="#5a4a63"/>
-<path d="M0 275 Q150 235 300 262 T640 258 V310 H0Z" fill="#3f3d52"/>
+<circle cx="440" cy="250" r="46" fill="#eef1f4"/>
+<path d="M0 250 Q120 190 230 230 T470 215 T640 235 V300 H0Z" fill="#2c3b4c"/>
+<path d="M0 275 Q150 235 300 262 T640 258 V310 H0Z" fill="#243040"/>
 <rect y="290" width="640" height="170" fill="url(#wat)"/>
-<rect x="380" y="300" width="120" height="4" fill="#ffd7b8" opacity=".6"/>
-<rect x="400" y="314" width="80" height="3" fill="#ffd7b8" opacity=".45"/>
-<g fill="#16241e">
+<rect x="380" y="300" width="120" height="4" fill="#eef1f4" opacity=".6"/>
+<rect x="400" y="314" width="80" height="3" fill="#eef1f4" opacity=".45"/>
+<g fill="#0b0c0c">
 <path d="M0 300 L28 200 L56 300Z"/><path d="M36 300 L70 170 L104 300Z"/><path d="M90 300 L118 215 L146 300Z"/>
 <path d="M560 300 L590 190 L620 300Z"/><path d="M600 300 L628 220 L656 300Z"/>
 </g>
@@ -115,7 +116,7 @@ html{scroll-padding-top:20px}
 <rect x="184" y="50" width="14" height="52" rx="3" fill="#3a4a5c"/>
 <circle cx="40" cy="22" r="26" fill="#26333f"/><circle cx="40" cy="22" r="9" fill="#101820"/>
 <circle cx="102" cy="22" r="26" fill="#26333f"/><circle cx="102" cy="22" r="9" fill="#101820"/>
-<circle cx="28" cy="78" r="6" fill="#e2492d"/>
+<circle cx="28" cy="78" r="6" fill="#ffffff"/>
 <text x="40" y="83" fill="#ffffff" font-family="Inter,sans-serif" font-size="13" font-weight="600">REC</text>
 </g>
 </svg>

@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1117);--ink:light-dark(#101820,#eef1f4);--mut:light-dark(#55606b,#9aa6b2);--line:light-dark(#dfe3e7,#243040);--navy:#101820;--acc:light-dark(#e2492d,#ff6a4d);--soft:light-dark(#f2f4f6,#131c26)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1117);--ink:light-dark(#101820,#eef1f4);--mut:light-dark(#55606b,#9aa6b2);--line:light-dark(#dfe3e7,#243040);--navy:#101820;--acc:light-dark(#101820,#e6ebf0);--soft:light-dark(#f2f4f6,#131c26)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -32,7 +32,7 @@ a{color:inherit}
 .kpis div{display:flex;flex-direction:column}
 .kpis strong{font:800 34px/1 Archivo,sans-serif}
 .kpis small{font-size:14px;color:#b7c1cc;max-width:20ch}
-.kpis .hot strong{color:#ff7a5c}
+.kpis .hot strong{color:#ffffff;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 .ladder{display:flex;flex-direction:column;gap:7px}
 .row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
 .row .lb{line-height:1.25}
@@ -41,9 +41,9 @@ a{color:inherit}
 .bar i{position:absolute;inset:0 auto 0 0;background:#6f8299;border-radius:3px}
 .bar em{position:absolute;top:2px;font-style:normal;font-weight:600;font-size:13px;white-space:nowrap}
 .ladder2{display:flex;flex-direction:column;gap:7px;margin:20px 0}.ladder2 .row .lb small{color:var(--mut)}.ladder2 .bar{background:var(--soft)}.ladder2 .bar i{background:#9aa8b6}.ladder2 .bar em{color:var(--ink)}.ladder2 .row.us .bar i{background:var(--acc)}.ladder2 .row.us .lb b{color:var(--acc)}
-.row.es .bar i{background:#46586b}
-.row.us .bar i{background:#ff6a4d}
-.row.us .lb b{color:#ff7a5c}
+.row.es .bar i{background:#b7c1cc}
+.row.us .bar i{background:var(--acc)}
+.row.us .lb b{color:var(--acc)}
 @media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
 nav.scroll{display:flex;gap:8px;white-space:nowrap;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
 nav.scroll a{flex:none;text-decoration:none;padding:10px 14px;border-radius:999px;background:var(--soft);font-weight:500;font-size:15px}
@@ -81,12 +81,12 @@ footer{background:var(--navy);color:#b7c1cc;font-size:14px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 html{scroll-padding-top:72px}
 
-.draft{max-width:none;margin:0;background:var(--acc);color:#fff;font-size:14px;font-weight:600;padding:8px max(5vw,16px)}
+.draft{max-width:none;margin:0;background:#0b0c0c;color:#fff;font-size:14px;font-weight:600;padding:8px max(5vw,16px)}
 .cover{min-height:min(88vh,760px);display:flex;align-items:flex-end}
 .cover h1{font-size:clamp(44px,8vw,104px);letter-spacing:-.02em;margin-bottom:.25em}
 .cover .sub{font:500 clamp(20px,2.4vw,28px)/1.3 Archivo,sans-serif;color:#d6dde4;max-width:32ch}
 .kick{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:12px;display:block}
-.hero .kick{color:#ff7a5c}
+.hero .kick{color:#b7c1cc}
 .lead{font-size:clamp(18px,1.6vw,21px);max-width:60ch}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(20px,3vw,40px);margin-top:24px}
 .three>div{border-top:3px solid var(--ink);padding-top:14px}
