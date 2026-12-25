@@ -193,9 +193,10 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <div style="margin-top:28px"><h3>Tarifa oficial 2026 de Naturgy (clientes externos, sin IVA)</h3><ul>
 <li>Habitación Executive: 99 € por noche; en uso doble, 123 €. Superior: 132 € (162 € doble). Hay 120 Executive, 18 Twin (dos camas) y 10 Superior.</li>
 <li>Desayuno buffet: 16,50 €. Menú más sencillo para comida o cena (Muralla): 33,90 €. Picnic para rodajes: 12,60 €.</li>
-<li>Alumnos y equipo en habitación doble: unos 146 € por persona y noche con pensión completa (61,50 € de habitación y unos 84 € de comidas). Para 44 personas (30 alumnos y 14 de equipo) durante 9 noches: unos 57.800 € sin IVA, antes de negociar.</li>
+<li>Habitaciones: las 18 Twin (dos camas) para 36 personas: los 30 alumnos y 6 monitores. El resto del equipo (8 personas) en habitación individual.</li>
+<li>En doble: unos 146 € por persona y noche con pensión completa (61,50 € de habitación y unos 84 € de comidas). En individual: unos 183 €. Para 44 personas durante 9 noches: unos 60.500 € sin IVA, antes de negociar.</li>
 <li>Ponentes en habitación individual: unos 183 € por noche con comidas. Con una noche por ponente, unos 730 €.</li>
-<li><b>Ojo:</b> 44 personas en dobles necesitan 22 habitaciones de dos camas y la web del campus habla de 18 Twin. Hay que preguntar a Provocador si las Executive admiten dos camas o camas supletorias, y si «uso doble» es el precio de la habitación entera (es lo lógico, aunque la tarifa diga «por persona»).</li>
+<li><b>Ojo:</b> con más de 36 personas en doble no hay camas: las 18 Twin son las únicas de dos camas. Hay que preguntar a Provocador si «uso doble» es el precio de la habitación entera (es lo lógico, aunque la tarifa diga «por persona»).</li>
 <li>Aulas por jornada: de 195 € (10 personas) a 650 € (70 personas). Auditorio Europa (72 personas) para el estreno: 750 €.</li>
 <li>Naturgy alquila focos, micrófonos, intercom y portátiles, pero no cámaras de cine: las cámaras siguen siendo de Falco.</li>
 </ul><p class="note">Fuentes: <a href="https://static.gnf-multimedia-content.com/Puente_Nuevo/pdf/Servicios_y_Tarifas_Puente_Nuevo_EXTERNOS_v08.pdf">Servicios y tarifas 2026</a>, <a href="https://static.gnf-multimedia-content.com/Puente_Nuevo/pdf/Normas-reglamento-Campus_v2.pdf">reglamento del campus</a> y <a href="https://static.gnf-multimedia-content.com/Puente_Nuevo/pdf/Libro_Tarifas_audiovisuales_v3.pdf">alquiler audiovisual</a>.</p></div><p class="note" style="margin-top:16px">Fuentes: <a href="https://campuspuentenuevo.naturgy.com/servicios/instalaciones-deportivas">instalaciones deportivas</a> e <a href="https://campuspuentenuevo.naturgy.com/instalaciones">instalaciones</a> del Campus Puente Nuevo, y <a href="https://eventoplus.com/en/?p=216759">eventoplus</a>.</p>
@@ -235,7 +236,7 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <section class="band" id="presupuesto">
 <div class="in">
 <h2>El descuento de Naturgy es lo que más cambia las cuentas</h2>
-<p>El alojamiento es el gasto más grande: unos 57.800 € a la tarifa oficial de Naturgy (unos 146 € por persona y noche con pensión completa, todos en habitación doble) para 44 personas durante 9 noches, más los ponentes en individual. Por eso la «tarifa especial de colaboración» es lo que decide si el campamento sale a cuenta. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
+<p>El alojamiento es el gasto más grande: unos 60.500 € a la tarifa oficial de Naturgy para 44 personas durante 9 noches: 36 en las 18 habitaciones de dos camas (unos 146 € por persona y noche con pensión completa) y 8 del equipo en individual (unos 183 €), más los ponentes. Por eso la «tarifa especial de colaboración» es lo que decide si el campamento sale a cuenta. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
 <div class="calc">
 <div>
 <input type="hidden" id="du" value="10"><output id="duO" hidden></output>
@@ -243,7 +244,7 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <input type="range" id="al" min="16" max="40" step="1" value="30">
 <label for="pr">Precio por alumno <output id="prO"></output></label>
 <input type="range" id="pr" min="1000" max="6500" step="100" value="3900">
-<label for="no">Alojamiento y comidas por persona y noche, en habitación doble (tarifa oficial 2026: unos 146 € sin IVA) <output id="noO"></output></label>
+<label for="no">Alojamiento y comidas por persona y noche en habitación doble (tarifa oficial 2026: unos 146 € sin IVA; quien no cabe en las 18 habitaciones dobles paga 37 € más en individual) <output id="noO"></output></label>
 <input type="range" id="no" min="30" max="200" step="2" value="146">
 <label for="de">Descuento o patrocinio de Naturgy <output id="deO"></output></label>
 <input type="range" id="de" min="0" max="100" step="5" value="0">
@@ -437,6 +438,7 @@ const L=[
 {f:'25 dic 2026',t:'Avance diario: derechos de los cortos y de imagen. Los alumnos son autores; BELMAR, como productora, puede proyectar y difundir los cortos si se firma por escrito. Desde los 14 años el joven puede dar permiso para su imagen; con menores, mejor que firmen también los padres.'},
 {f:'25 dic 2026',t:'Colores corregidos: solo los de BELMAR (azul #0F1822, negro, blanco y grises). Quitados el coral y el verde que no eran de la marca. Tipografía pendiente de confirmar con Lupe.'},
 {f:'25 dic 2026',t:'Todo el equipo pasa a habitación doble, como los alumnos: unos 146 € por persona y noche en vez de 154 €. Los ponentes, en individual. Nueva lista de ponentes. Pendiente: confirmar que hay habitaciones de dos camas para todos.'},
+{f:'25 dic 2026',t:'El campus solo tiene 18 habitaciones de dos camas: 30 alumnos y 6 monitores en doble; los otros 8 del equipo, en individual. Alojamiento: unos 60.500 €.'},
 {f:'Siguiente',t:'Inscripción y becas, salud y plan B, móviles. Después: programa hora a hora y borrador del correo a Falco.'},
 {f:'Más adelante',t:'Programa detallado con horarios, borrador de las bases y del contrato de cesión de derechos (a partir de los de Playlab), y dossier para las familias.'}
 ];
@@ -447,8 +449,8 @@ const FIX=[['Alquiler de equipo de cine',6000,1],['Lupe y Patricio',6000,1],['Pr
 function calc(){
  const t=+$('du').value,a=+$('al').value,p=+$('pr').value,n=+$('no').value,d=+$('de').value,c=+$('pv').value;
  $('duO').textContent=t+' días';$('alO').textContent=a;$('prO').textContent=eu(p);$('noO').textContent=eu(n);$('deO').textContent=d+' %';$('pvO').textContent=c+' %';
- const g=Math.ceil(a/3),aloj=Math.round((a+4+g)*(t-1)*n*(1-d/100));
- const items=[[`Alojamiento y comida (${t-1} noches, en doble)`,aloj],['Ponentes: 4 noches en individual',Math.round(4*183*(1-d/100))],[`Monitores de grupo (${g} × 1.000 €)`,Math.round(g*1000*t/10)],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Detalle sorpresa para cada alumno',a*35]];
+ const g=Math.ceil(a/3),P=a+4+g,aloj=Math.round((P*n+Math.max(0,P-36)*37)*(t-1)*(1-d/100));
+ const items=[[`Alojamiento y comida (${t-1} noches; ${Math.min(P,36)} en doble y ${Math.max(0,P-36)} en individual)`,aloj],['Ponentes: 4 noches en individual',Math.round(4*183*(1-d/100))],[`Monitores de grupo (${g} × 1.000 €)`,Math.round(g*1000*t/10)],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Detalle sorpresa para cada alumno',a*35]];
  const ing=a*p,com=Math.round(ing*c/100),sub=items.reduce((s,i)=>s+i[1],0),imp=Math.round(sub*.1),tot=sub+imp+com,b=ing-tot;
  $('bote').textContent=(b<0?'−':'')+eu(Math.abs(b));$('bote').classList.toggle('neg',b<0);
  $('eq').textContent=`Ingresos: ${eu(ing)} · Gastos: ${eu(tot)} · Precio por día: ${eu(Math.round(p/t))} · Precio mínimo para no perder: ${eu(Math.ceil((sub+imp)/(1-c/100)/a/10)*10)} por alumno`;
