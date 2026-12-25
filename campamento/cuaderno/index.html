@@ -236,7 +236,7 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <section class="band" id="presupuesto">
 <div class="in">
 <h2>El descuento de Naturgy es lo que más cambia las cuentas</h2>
-<p>El alojamiento es el gasto más grande: unos 60.500 € a la tarifa oficial de Naturgy para 44 personas durante 9 noches: 36 en las 18 habitaciones de dos camas (unos 146 € por persona y noche con pensión completa) y 8 del equipo en individual (unos 183 €), más los ponentes. Por eso la «tarifa especial de colaboración» es lo que decide si el campamento sale a cuenta. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
+<p>Alojamiento y comidas son el gasto más grande, y ahora van por separado: a la tarifa oficial de Naturgy, las habitaciones cuestan unos 27.450 € (36 personas en las 18 habitaciones dobles, a 61,50 € por persona y noche, y 8 del equipo y los ponentes en individual, a 99 €) y las comidas, unos 33.700 € (unos 84,30 € por persona y día). Si Naturgy paga todo el alojamiento, el fondo sube unos 30.000 €. Por eso la «tarifa especial de colaboración» es lo que decide si el campamento sale a cuenta. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
 <div class="calc">
 <div>
 <input type="hidden" id="du" value="10"><output id="duO" hidden></output>
@@ -244,18 +244,23 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <input type="range" id="al" min="16" max="40" step="1" value="30">
 <label for="pr">Precio por alumno <output id="prO"></output></label>
 <input type="range" id="pr" min="1000" max="6500" step="100" value="3900">
-<label for="no">Alojamiento y comidas por persona y noche en habitación doble (tarifa oficial 2026: unos 146 € sin IVA; quien no cabe en las 18 habitaciones dobles paga 37 € más en individual) <output id="noO"></output></label>
-<input type="range" id="no" min="30" max="200" step="2" value="146">
-<label for="de">Descuento o patrocinio de Naturgy <output id="deO"></output></label>
+<label for="no">Habitación por persona y noche, en doble (tarifa oficial 2026: 61,50 €; en individual, 99 €) <output id="noO"></output></label>
+<input type="range" id="no" min="0" max="100" step="0.5" value="61.5">
+<label for="de">Descuento de Naturgy en habitaciones (100 % = Naturgy paga todo el alojamiento) <output id="deO"></output></label>
 <input type="range" id="de" min="0" max="100" step="5" value="0">
+<label for="co">Comidas por persona y día: desayuno, comida y cena (tarifa oficial 2026: unos 84,30 €) <output id="coO"></output></label>
+<input type="range" id="co" min="20" max="120" step="0.1" value="84.3">
+<label for="dc">Descuento de Naturgy en comidas <output id="dcO"></output></label>
+<input type="range" id="dc" min="0" max="100" step="5" value="0">
 <label for="pv">Comisión de Provocador sobre ventas <output id="pvO"></output></label>
 <input type="range" id="pv" min="0" max="30" step="1" value="15">
 <div class="presets">
-<button type="button" data-p="30,3900,146,0,15,10">Tarifa oficial de Naturgy, sin descuento</button>
-<button type="button" data-p="30,3900,146,30,15,10">Naturgy al 30 % de descuento</button>
-<button type="button" data-p="24,3900,146,30,15,10">30 % de descuento, solo 24 plazas</button>
-<button type="button" data-p="30,3900,146,50,15,10">Naturgy al 50 %</button>
-<button type="button" data-p="20,3900,146,0,15,10">Peor caso: 20 plazas y tarifa oficial</button>
+<button type="button" data-p="30,3900,61.5,0,15,10,84.3,0">Tarifa oficial de Naturgy, sin descuento</button>
+<button type="button" data-p="30,3900,61.5,100,15,10,84.3,0">Naturgy paga todo el alojamiento</button>
+<button type="button" data-p="30,3900,61.5,100,15,10,84.3,30">Alojamiento gratis y comidas al 30 %</button>
+<button type="button" data-p="24,3900,61.5,100,15,10,84.3,0">Alojamiento gratis, solo 24 plazas</button>
+<button type="button" data-p="30,3900,61.5,30,15,10,84.3,30">Naturgy al 30 % en todo</button>
+<button type="button" data-p="20,3900,61.5,0,15,10,84.3,0">Peor caso: 20 plazas y tarifa oficial</button>
 </div>
 <p class="note" style="margin-top:16px">Se calcula con una noche menos que días, el equipo alojado en el campus (Lupe, Patricio, un monitor por cada grupo de tres alumnos y 2 personas de making of), equipo y sueldos proporcionales a los días, un detalle sorpresa para cada alumno (unos 35 €) y un 10 % de imprevistos. Hay que confirmar con una gestoría si se cobra IVA, porque no está claro que el campamento esté exento.</p>
 </div>
@@ -439,6 +444,7 @@ const L=[
 {f:'25 dic 2026',t:'Colores corregidos: solo los de BELMAR (azul #0F1822, negro, blanco y grises). Quitados el coral y el verde que no eran de la marca. Tipografía pendiente de confirmar con Lupe.'},
 {f:'25 dic 2026',t:'Todo el equipo pasa a habitación doble, como los alumnos: unos 146 € por persona y noche en vez de 154 €. Los ponentes, en individual. Nueva lista de ponentes. Pendiente: confirmar que hay habitaciones de dos camas para todos.'},
 {f:'25 dic 2026',t:'El campus solo tiene 18 habitaciones de dos camas: 30 alumnos, 4 monitores y el making of en doble; Lupe, Patricio y 6 monitores, en individual. Alojamiento: unos 60.500 €.'},
+{f:'25 dic 2026',t:'Habitaciones y comidas, por separado: unos 27.450 € y 33.700 € a tarifa oficial. La calculadora tiene un descuento para cada cosa, para probar que Naturgy pague todo el alojamiento.'},
 {f:'Siguiente',t:'Inscripción y becas, salud y plan B, móviles. Después: programa hora a hora y borrador del correo a Falco.'},
 {f:'Más adelante',t:'Programa detallado con horarios, borrador de las bases y del contrato de cesión de derechos (a partir de los de Playlab), y dossier para las familias.'}
 ];
@@ -447,17 +453,17 @@ document.getElementById('log').innerHTML=L.map(l=>`<li><b>${esc(l.f)}</b><span>$
 const $=i=>document.getElementById(i);
 const FIX=[['Alquiler de equipo de cine',6000,1],['Lupe y Patricio',6000,1],['Producción y logística',1000,1],['Making of y resumen diario (2 personas)',3000,1],['Masterclasses',2800],['Autobús desde Madrid',1000],['Seguros',750,1],['Diseño y material de comunicación',2000],['Inversión en anuncios (Google y redes)',3000],['Material y proyección',800],['Premio de distribución',5000]];
 function calc(){
- const t=+$('du').value,a=+$('al').value,p=+$('pr').value,n=+$('no').value,d=+$('de').value,c=+$('pv').value;
- $('duO').textContent=t+' días';$('alO').textContent=a;$('prO').textContent=eu(p);$('noO').textContent=eu(n);$('deO').textContent=d+' %';$('pvO').textContent=c+' %';
- const g=Math.ceil(a/3),P=a+4+g,aloj=Math.round((P*n+Math.max(0,P-36)*37)*(t-1)*(1-d/100));
- const items=[[`Alojamiento y comida (${t-1} noches; ${Math.min(P,36)} en doble y ${Math.max(0,P-36)} en individual)`,aloj],['Ponentes: 4 noches en individual',Math.round(4*183*(1-d/100))],[`Monitores de grupo (${g} × 1.000 €)`,Math.round(g*1000*t/10)],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Detalle sorpresa para cada alumno',a*35]];
+ const t=+$('du').value,a=+$('al').value,p=+$('pr').value,n=+$('no').value,d=+$('de').value,c=+$('pv').value,m=+$('co').value,dc=+$('dc').value,ed=x=>new Intl.NumberFormat('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}).format(x)+' €';
+ $('duO').textContent=t+' días';$('alO').textContent=a;$('prO').textContent=eu(p);$('noO').textContent=ed(n);$('coO').textContent=ed(m);$('dcO').textContent=dc+' %';$('deO').textContent=d+' %';$('pvO').textContent=c+' %';
+ const g=Math.ceil(a/3),P=a+4+g,ind=n+37.5,hab=Math.round((P*n+Math.max(0,P-36)*37.5)*(t-1)*(1-d/100)),hp=Math.round(4*ind*(1-d/100)),com2=Math.round((P*(t-1)+4)*m*(1-dc/100));
+ const items=[[`Habitaciones (${t-1} noches; ${Math.min(P,36)} en doble y ${Math.max(0,P-36)} en individual)`,hab],['Habitaciones de los ponentes (4 noches en individual)',hp],[`Comidas (${P} personas × ${t-1} días, y los ponentes)`,com2],[`Monitores de grupo (${g} × 1.000 €)`,Math.round(g*1000*t/10)],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Detalle sorpresa para cada alumno',a*35]];
  const ing=a*p,com=Math.round(ing*c/100),sub=items.reduce((s,i)=>s+i[1],0),imp=Math.round(sub*.1),tot=sub+imp+com,b=ing-tot;
  $('bote').textContent=(b<0?'−':'')+eu(Math.abs(b));$('bote').classList.toggle('neg',b<0);
  $('eq').textContent=`Ingresos: ${eu(ing)} · Gastos: ${eu(tot)} · Precio por día: ${eu(Math.round(p/t))} · Precio mínimo para no perder: ${eu(Math.ceil((sub+imp)/(1-c/100)/a/10)*10)} por alumno`;
  $('desg').innerHTML=[...items,['Imprevistos (10 %)',imp],[`Provocador: promoción y Google Ads (${c} %)`,com]].map(i=>`<tr><td>${i[0]}</td><td class="n">${eu(i[1])}</td></tr>`).join('')+`<tr><td><b>Total de gastos</b></td><td class="n"><b>${eu(tot)}</b></td></tr>`;
 }
-['du','al','pr','no','de','pv'].forEach(i=>$(i).addEventListener('input',calc));
-document.querySelectorAll('[data-p]').forEach(bt=>bt.addEventListener('click',()=>{const v=bt.dataset.p.split(',');['al','pr','no','de','pv','du'].forEach((i,k)=>$(i).value=v[k]);calc()}));
+['du','al','pr','no','de','pv','co','dc'].forEach(i=>$(i).addEventListener('input',calc));
+document.querySelectorAll('[data-p]').forEach(bt=>bt.addEventListener('click',()=>{const v=bt.dataset.p.split(',');['al','pr','no','de','pv','du','co','dc'].forEach((i,k)=>$(i).value=v[k]);calc()}));
 calc();
 }
 </script>
