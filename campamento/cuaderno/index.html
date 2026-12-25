@@ -191,9 +191,11 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <div><h3>Naturaleza</h3><p>148 habitaciones en 27 casas, junto al río Alberche y el embalse. Cada rincón del campus es una localización.</p></div>
 </div>
 <div style="margin-top:28px"><h3>Tarifa oficial 2026 de Naturgy (clientes externos, sin IVA)</h3><ul>
-<li>Habitación Executive: 99 € por noche; en uso doble, 123 €. Superior: 132 € (162 € doble). Solo hay 18 habitaciones con dos camas: caben 36 alumnos.</li>
+<li>Habitación Executive: 99 € por noche; en uso doble, 123 €. Superior: 132 € (162 € doble). Hay 120 Executive, 18 Twin (dos camas) y 10 Superior.</li>
 <li>Desayuno buffet: 16,50 €. Menú más sencillo para comida o cena (Muralla): 33,90 €. Picnic para rodajes: 12,60 €.</li>
-<li>Coste por persona y noche con pensión completa: unos 154 € (alumnos en habitación doble, equipo en individual). Unos 9 noches para 44 personas (30 alumnos y 14 de equipo): casi 61.000 € sin IVA, antes de negociar.</li>
+<li>Alumnos y equipo en habitación doble: unos 146 € por persona y noche con pensión completa (61,50 € de habitación y unos 84 € de comidas). Para 44 personas (30 alumnos y 14 de equipo) durante 9 noches: unos 57.800 € sin IVA, antes de negociar.</li>
+<li>Ponentes en habitación individual: unos 183 € por noche con comidas. Con una noche por ponente, unos 730 €.</li>
+<li><b>Ojo:</b> 44 personas en dobles necesitan 22 habitaciones de dos camas y la web del campus habla de 18 Twin. Hay que preguntar a Provocador si las Executive admiten dos camas o camas supletorias, y si «uso doble» es el precio de la habitación entera (es lo lógico, aunque la tarifa diga «por persona»).</li>
 <li>Aulas por jornada: de 195 € (10 personas) a 650 € (70 personas). Auditorio Europa (72 personas) para el estreno: 750 €.</li>
 <li>Naturgy alquila focos, micrófonos, intercom y portátiles, pero no cámaras de cine: las cámaras siguen siendo de Falco.</li>
 </ul><p class="note">Fuentes: <a href="https://static.gnf-multimedia-content.com/Puente_Nuevo/pdf/Servicios_y_Tarifas_Puente_Nuevo_EXTERNOS_v08.pdf">Servicios y tarifas 2026</a>, <a href="https://static.gnf-multimedia-content.com/Puente_Nuevo/pdf/Normas-reglamento-Campus_v2.pdf">reglamento del campus</a> y <a href="https://static.gnf-multimedia-content.com/Puente_Nuevo/pdf/Libro_Tarifas_audiovisuales_v3.pdf">alquiler audiovisual</a>.</p></div><p class="note" style="margin-top:16px">Fuentes: <a href="https://campuspuentenuevo.naturgy.com/servicios/instalaciones-deportivas">instalaciones deportivas</a> e <a href="https://campuspuentenuevo.naturgy.com/instalaciones">instalaciones</a> del Campus Puente Nuevo, y <a href="https://eventoplus.com/en/?p=216759">eventoplus</a>.</p>
@@ -233,7 +235,7 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <section class="band" id="presupuesto">
 <div class="in">
 <h2>El descuento de Naturgy es lo que más cambia las cuentas</h2>
-<p>El alojamiento es el gasto más grande: casi 61.000 € a la tarifa oficial de Naturgy (unos 154 € por persona y noche con pensión completa) para 44 personas durante 9 noches. Por eso la «tarifa especial de colaboración» es lo que decide si el campamento sale a cuenta. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
+<p>El alojamiento es el gasto más grande: unos 57.800 € a la tarifa oficial de Naturgy (unos 146 € por persona y noche con pensión completa, todos en habitación doble) para 44 personas durante 9 noches, más los ponentes en individual. Por eso la «tarifa especial de colaboración» es lo que decide si el campamento sale a cuenta. Mueve los controles para ver cuánto queda para el bote de BELMAR. Los sueldos de Lupe y Patricio (3.000 € cada uno) ya están contados como gasto. Provocador, la empresa que gestiona el campus, llevaría la promoción y las campañas de Google Ads a cambio de un porcentaje de las ventas: lo habitual en agencias es un 10–15 %, pero su comisión real está por negociar.</p>
 <div class="calc">
 <div>
 <input type="hidden" id="du" value="10"><output id="duO" hidden></output>
@@ -241,18 +243,18 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <input type="range" id="al" min="16" max="40" step="1" value="30">
 <label for="pr">Precio por alumno <output id="prO"></output></label>
 <input type="range" id="pr" min="1000" max="6500" step="100" value="3900">
-<label for="no">Alojamiento y comidas por persona y noche (tarifa oficial 2026: unos 154 € sin IVA) <output id="noO"></output></label>
-<input type="range" id="no" min="30" max="200" step="2" value="154">
+<label for="no">Alojamiento y comidas por persona y noche, en habitación doble (tarifa oficial 2026: unos 146 € sin IVA) <output id="noO"></output></label>
+<input type="range" id="no" min="30" max="200" step="2" value="146">
 <label for="de">Descuento o patrocinio de Naturgy <output id="deO"></output></label>
 <input type="range" id="de" min="0" max="100" step="5" value="0">
 <label for="pv">Comisión de Provocador sobre ventas <output id="pvO"></output></label>
 <input type="range" id="pv" min="0" max="30" step="1" value="15">
 <div class="presets">
-<button type="button" data-p="30,3900,154,0,15,10">Tarifa oficial de Naturgy, sin descuento</button>
-<button type="button" data-p="30,3900,154,30,15,10">Naturgy al 30 % de descuento</button>
-<button type="button" data-p="24,3900,154,30,15,10">30 % de descuento, solo 24 plazas</button>
-<button type="button" data-p="30,3900,154,50,15,10">Naturgy al 50 %</button>
-<button type="button" data-p="20,3900,154,0,15,10">Peor caso: 20 plazas y tarifa oficial</button>
+<button type="button" data-p="30,3900,146,0,15,10">Tarifa oficial de Naturgy, sin descuento</button>
+<button type="button" data-p="30,3900,146,30,15,10">Naturgy al 30 % de descuento</button>
+<button type="button" data-p="24,3900,146,30,15,10">30 % de descuento, solo 24 plazas</button>
+<button type="button" data-p="30,3900,146,50,15,10">Naturgy al 50 %</button>
+<button type="button" data-p="20,3900,146,0,15,10">Peor caso: 20 plazas y tarifa oficial</button>
 </div>
 <p class="note" style="margin-top:16px">Se calcula con una noche menos que días, el equipo alojado en el campus (Lupe, Patricio, un monitor por cada grupo de tres alumnos y 2 personas de making of), equipo y sueldos proporcionales a los días, un detalle sorpresa para cada alumno (unos 35 €) y un 10 % de imprevistos. Hay que confirmar con una gestoría si se cobra IVA, porque no está claro que el campamento esté exento.</p>
 </div>
@@ -320,8 +322,19 @@ h1,h2{font-family:'Libertinus Sans',Georgia,serif;font-weight:700;text-transform
 <div><h3>Dirección</h3><p>Lupe y Patricio: programa, clases, guiones y estreno.</p></div>
 <div><h3>10 monitores de grupo</h3><p>Uno por grupo y por corto, con sueldo (en la calculadora, 1.000 € cada uno). Perfil: recién titulados o alumnos de último año de escuelas de cine, y que varios tengan el título de monitor de tiempo libre. Acompañan a su grupo todo el día y se turnan por la noche.</p></div>
 <div><h3>Making of: 2 personas</h3><p>Una graba y otra monta. Cada noche, un resumen del día para las familias y las redes; al final, una pieza de 3 a 5 minutos para el estreno, la web y la campaña del año siguiente.</p></div>
-<div><h3>Ponentes</h3><p>Cuatro masterclasses. El campus pone su personal: cocina, limpieza y mantenimiento.</p></div>
+<div><h3>Ponentes</h3><p>Cuatro masterclasses. Cada ponente duerme una noche, en habitación individual. El campus pone su personal: cocina, limpieza y mantenimiento.</p></div>
 </div>
+
+<h3 class="sub3" style="margin-top:48px">Lista de ponentes</h3>
+<div style="overflow-x:auto"><table class="t">
+<thead><tr><th>Ponente</th><th>De qué habla</th><th>Día</th><th>Alojamiento</th><th>Estado</th></tr></thead>
+<tbody>
+<tr><td>Diego Blanco</td><td>Narrativa: cómo encontrar y contar una historia</td><td>Día 2</td><td>1 noche, individual</td><td>Previsto, sin contactar</td></tr>
+<tr><td>Cineasta de animación nominado al Óscar</td><td>Su experiencia y su estudio de animación</td><td>Día 4</td><td>1 noche, individual</td><td>Falta el nombre</td></tr>
+<tr><td>Álvaro Hernández Blanco</td><td>Hacer un corto que llega a los Goya («Los cayucos de Kayar»)</td><td>Día 5 o 6</td><td>1 noche, individual</td><td>Previsto, sin contactar. Confirmar si fue nominado o candidato</td></tr>
+<tr><td>Federica Cafferata</td><td>Distribución y comunicación: cómo mover una película</td><td>Día 9</td><td>1 noche, individual</td><td>Previsto, sin contactar. Confirmar quién es</td></tr>
+</tbody></table></div>
+<p class="note">Cada ponente: unos 700 € de honorarios (2.800 € en total) y una noche en habitación individual con comidas (unos 183 €). El viaje no está contado todavía.</p>
 
 <h3 class="sub3" style="margin-top:48px">Más ponentes posibles (ideas, sin contactar)</h3>
 <div class="cols">
@@ -423,6 +436,7 @@ const L=[
 {f:'24 dic 2026',t:'Permisos si hay menores en Castilla y León: aviso a la Junta, monitores con título y un coordinador, autorización de los padres y certificado de delitos sexuales. Edades pendientes de decidir con Patricio.'},
 {f:'25 dic 2026',t:'Avance diario: derechos de los cortos y de imagen. Los alumnos son autores; BELMAR, como productora, puede proyectar y difundir los cortos si se firma por escrito. Desde los 14 años el joven puede dar permiso para su imagen; con menores, mejor que firmen también los padres.'},
 {f:'25 dic 2026',t:'Colores corregidos: solo los de BELMAR (azul #0F1822, negro, blanco y grises). Quitados el coral y el verde que no eran de la marca. Tipografía pendiente de confirmar con Lupe.'},
+{f:'25 dic 2026',t:'Todo el equipo pasa a habitación doble, como los alumnos: unos 146 € por persona y noche en vez de 154 €. Los ponentes, en individual. Nueva lista de ponentes. Pendiente: confirmar que hay habitaciones de dos camas para todos.'},
 {f:'Siguiente',t:'Inscripción y becas, salud y plan B, móviles. Después: programa hora a hora y borrador del correo a Falco.'},
 {f:'Más adelante',t:'Programa detallado con horarios, borrador de las bases y del contrato de cesión de derechos (a partir de los de Playlab), y dossier para las familias.'}
 ];
@@ -434,7 +448,7 @@ function calc(){
  const t=+$('du').value,a=+$('al').value,p=+$('pr').value,n=+$('no').value,d=+$('de').value,c=+$('pv').value;
  $('duO').textContent=t+' días';$('alO').textContent=a;$('prO').textContent=eu(p);$('noO').textContent=eu(n);$('deO').textContent=d+' %';$('pvO').textContent=c+' %';
  const g=Math.ceil(a/3),aloj=Math.round((a+4+g)*(t-1)*n*(1-d/100));
- const items=[[`Alojamiento y comida (${t-1} noches)`,aloj],[`Monitores de grupo (${g} × 1.000 €)`,Math.round(g*1000*t/10)],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Detalle sorpresa para cada alumno',a*35]];
+ const items=[[`Alojamiento y comida (${t-1} noches, en doble)`,aloj],['Ponentes: 4 noches en individual',Math.round(4*183*(1-d/100))],[`Monitores de grupo (${g} × 1.000 €)`,Math.round(g*1000*t/10)],...FIX.map(f=>[f[0],f[2]?Math.round(f[1]*t/10):f[1]]),['Detalle sorpresa para cada alumno',a*35]];
  const ing=a*p,com=Math.round(ing*c/100),sub=items.reduce((s,i)=>s+i[1],0),imp=Math.round(sub*.1),tot=sub+imp+com,b=ing-tot;
  $('bote').textContent=(b<0?'−':'')+eu(Math.abs(b));$('bote').classList.toggle('neg',b<0);
  $('eq').textContent=`Ingresos: ${eu(ing)} · Gastos: ${eu(tot)} · Precio por día: ${eu(Math.round(p/t))} · Precio mínimo para no perder: ${eu(Math.ceil((sub+imp)/(1-c/100)/a/10)*10)} por alumno`;
