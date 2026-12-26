@@ -11,6 +11,7 @@ Lo que contó Lupe (el orden de los 3 primeros lo puso ella):
 7. **Navegar con Oceanosofía**: hay proyectos que merecen la pena solo por la gente que conoces en el viaje y todo lo que aprendes. Me ha abierto la mente.
 8. **Un curso en Polonia.**
 9. **Formar equipo**: traer becarias con talento y hacer mentorías.
+10. **Volver a leer mucho.** (Lupe hará mañana la lista de libros.)
 
 ## Propuesta de carrusel (11 imágenes)
 
@@ -31,3 +32,4 @@ Imágenes: del álbum «BTS RRSS» (iCloud), vídeos y fotos de 2026. Marzo (251
 ## Por confirmar
 - Nombre exacto de «Chris Giordana».
 - Qué curso fue el de Polonia y para quién fue el spot de Londres.
+- Lista de libros leídos en 2026 (la hace Lupe).
