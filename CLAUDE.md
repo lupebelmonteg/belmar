@@ -8,6 +8,7 @@ Este repositorio no es de código: es el "despacho" de Lupe (BELMAR, productora 
 - Contexto general: página de Notion "Contexto BELMAR" (id `3f44e23ed514814d81b3d16cd9d8c366`).
 - La marca es **BELMAR** (nunca "BELMAR Studio"). Logos en `marca/logos/` y guía en `marca/README.md`. **Azul corporativo: `#101820`**.
 - Nunca envíes correos en su nombre: prepara borradores.
+- Si dice "¿seguimos con lo de Gema?": sigue con los casos 21 a 30 para Gema, empezando por Azvalor. La lista está en `casos-gema/siguientes-10.md` y las respuestas se guardan en `casos-gema/respuestas.md`. Pregúntale con opciones para elegir, no para escribir (más detalles en Contexto BELMAR, en «Dónde está cada cosa»).
 
 Otros recursos del repo:
 - `.claude/skills/pendientes/` — repaso de tareas una a una con el siguiente paso.
